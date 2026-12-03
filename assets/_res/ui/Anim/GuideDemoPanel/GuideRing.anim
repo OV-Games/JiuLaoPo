@@ -1,0 +1,64 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "GuideRing",
+  "_duration": 0.3,
+  "sample": 20,
+  "curveData": {
+    "paths": {
+      "Ring": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": true
+            },
+            {
+              "frame": 0.3,
+              "value": false
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 150
+            },
+            {
+              "frame": 0.25,
+              "value": 255
+            },
+            {
+              "frame": 0.3,
+              "value": 0
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "y": 5,
+                "x": 5,
+                "__type__": "cc.Vec2"
+              }
+            },
+            {
+              "frame": 0.25,
+              "value": {
+                "y": 1,
+                "x": 1,
+                "__type__": "cc.Vec2"
+              }
+            },
+            {
+              "frame": 0.3,
+              "value": {
+                "y": 0,
+                "x": 0,
+                "__type__": "cc.Vec2"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

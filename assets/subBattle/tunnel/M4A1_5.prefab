@@ -1,0 +1,140 @@
+[
+  {
+    "__type__": "cc.Prefab",
+    "_name": "M4A1_5",
+    "data": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "M4A1_5",
+    "_components": [
+      {
+        "__id__": 2
+      },
+      {
+        "__id__": 3
+      },
+      {
+        "__id__": 4
+      },
+      {
+        "__id__": 5
+      }
+    ],
+    "_prefab": {
+      "__id__": 6
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 160,
+      "height": 65
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        546,
+        318,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "_id": "ed654e2b-2922-47cd-b6ff-548b7acb2cd9"
+  },
+  {
+    "__type__": "cc.Sprite",
+    "_materials": [
+      {
+        "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+      }
+    ],
+    "_spriteFrame": {
+      "__uuid__": "13a16f16-ac09-4d00-95ca-88fc4a82283a"
+    },
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.RigidBody",
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.PhysicsPolygonCollider",
+    "points": [
+      {
+        "y": 19.5,
+        "x": 30.1,
+        "__type__": "cc.Vec2"
+      },
+      {
+        "y": 24.1,
+        "x": -26.5,
+        "__type__": "cc.Vec2"
+      },
+      {
+        "y": 12,
+        "x": -70.5,
+        "__type__": "cc.Vec2"
+      },
+      {
+        "y": -14,
+        "x": -68.5,
+        "__type__": "cc.Vec2"
+      },
+      {
+        "y": -14.8,
+        "x": -42.4,
+        "__type__": "cc.Vec2"
+      },
+      {
+        "y": -27.7,
+        "x": -11.5,
+        "__type__": "cc.Vec2"
+      },
+      {
+        "y": 3.1,
+        "x": 67.7,
+        "__type__": "cc.Vec2"
+      },
+      {
+        "y": 10,
+        "x": 66.4,
+        "__type__": "cc.Vec2"
+      }
+    ],
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "f1f534ovlVCaaYltXjbWh08",
+    "maxY": 1120,
+    "heroId": "tunnelhero_3",
+    "rigidBody": {
+      "__id__": 3
+    },
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "asset": {
+      "__id__": 0
+    },
+    "root": {
+      "__id__": 1
+    }
+  }
+]

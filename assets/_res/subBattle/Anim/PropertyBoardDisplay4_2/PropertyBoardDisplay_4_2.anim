@@ -1,0 +1,112 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "PropertyBoardDisplay_4_2",
+  "_duration": 11,
+  "sample": 10,
+  "wrapMode": 0,
+  "curveData": {
+    "props": {
+      "x": [
+        {
+          "frame": 0,
+          "value": 0,
+          "curve": "cubicOut"
+        },
+        {
+          "frame": 10,
+          "value": 0,
+          "curve": "cubicOut"
+        }
+      ],
+      "y": [
+        {
+          "frame": 0,
+          "value": 0
+        },
+        {
+          "frame": 10,
+          "value": 0,
+          "curve": "cubicInOut"
+        },
+        {
+          "frame": 10.2,
+          "value": 50,
+          "curve": "cubicIn"
+        },
+        {
+          "frame": 11,
+          "value": -800
+        }
+      ],
+      "angle": [
+        {
+          "frame": 0,
+          "value": 0
+        },
+        {
+          "frame": 10,
+          "value": 0,
+          "curve": "cubicOut"
+        },
+        {
+          "frame": 10.5,
+          "value": 22
+        }
+      ]
+    },
+    "paths": {
+      "PropertyLabel copy": {
+        "comps": {
+          "cc.Label": {
+            "string": [
+              {
+                "frame": 0,
+                "value": "10"
+              },
+              {
+                "frame": 1,
+                "value": "9"
+              },
+              {
+                "frame": 2,
+                "value": "8"
+              },
+              {
+                "frame": 3,
+                "value": "7"
+              },
+              {
+                "frame": 4,
+                "value": "6"
+              },
+              {
+                "frame": 5,
+                "value": "5"
+              },
+              {
+                "frame": 6,
+                "value": "4"
+              },
+              {
+                "frame": 7,
+                "value": "3"
+              },
+              {
+                "frame": 8,
+                "value": "2"
+              },
+              {
+                "frame": 9,
+                "value": "1"
+              },
+              {
+                "frame": 10,
+                "value": "0"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

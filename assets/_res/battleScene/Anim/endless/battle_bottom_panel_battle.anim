@@ -1,0 +1,73 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "battle_bottom_panel_battle",
+  "_duration": 0.3333333333333333,
+  "sample": 30,
+  "curveData": {
+    "paths": {
+      "PlayerCtrlPanel": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": true
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": -540
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": -540
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": -25.095
+            }
+          ]
+        }
+      },
+      "BattleShopMgr": {
+        "comps": {},
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": true
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": false
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": -640
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": -640
+            }
+          ]
+        }
+      },
+      "BagMgr": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": false
+            }
+          ]
+        }
+      }
+    }
+  }
+}

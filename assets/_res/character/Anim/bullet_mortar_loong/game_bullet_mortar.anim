@@ -1,0 +1,193 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_bullet_mortar",
+  "_duration": 1.3333333333333333,
+  "sample": 30,
+  "events": [
+    {
+      "frame": 1,
+      "func": "onAttack",
+      "params": []
+    }
+  ],
+  "curveData": {
+    "paths": {
+      "sprite": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 55,
+              "curve": "cubicIn"
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": [
+                0.007145877378435537,
+                0.4106976744186046,
+                0.58,
+                1
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": 400,
+              "curve": [
+                0.40042283298097253,
+                0.0013742071881607254,
+                1.0012684989429175,
+                0.5942917547568711
+              ]
+            },
+            {
+              "frame": 1,
+              "value": 0
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255,
+              "curve": "constant"
+            },
+            {
+              "frame": 1,
+              "value": 0
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "sprite/New Node/New Node copy": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0,
+                "value": 20
+              },
+              {
+                "frame": 0.9333333333333333,
+                "value": 20
+              },
+              {
+                "frame": 0.9666666666666667,
+                "value": 0
+              },
+              {
+                "frame": 1,
+                "value": 0
+              }
+            ]
+          }
+        }
+      },
+      "sprite/New Node/New Node copy2": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0,
+                "value": 10
+              },
+              {
+                "frame": 0.9333333333333333,
+                "value": 10
+              },
+              {
+                "frame": 0.9666666666666667,
+                "value": 0
+              },
+              {
+                "frame": 1,
+                "value": 0
+              }
+            ]
+          }
+        }
+      },
+      "sprite/New Node": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0,
+                "value": 10
+              },
+              {
+                "frame": 0.9333333333333333,
+                "value": 10
+              },
+              {
+                "frame": 0.9666666666666667,
+                "value": 0
+              },
+              {
+                "frame": 1,
+                "value": 0
+              }
+            ]
+          }
+        }
+      },
+      "default_radio_button_off": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 63
+            },
+            {
+              "frame": 0.5,
+              "value": 41
+            },
+            {
+              "frame": 0.9666666666666667,
+              "value": 66
+            },
+            {
+              "frame": 1,
+              "value": 0
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "curve": "cubicOut",
+              "value": {
+                "y": 1,
+                "z": 2,
+                "x": 2,
+                "__type__": "cc.Vec3"
+              }
+            },
+            {
+              "frame": 0.5,
+              "value": {
+                "y": 0.56,
+                "z": 1.6,
+                "x": 1.12,
+                "__type__": "cc.Vec3"
+              }
+            },
+            {
+              "frame": 1,
+              "value": {
+                "y": 1,
+                "z": 2,
+                "x": 2,
+                "__type__": "cc.Vec3"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

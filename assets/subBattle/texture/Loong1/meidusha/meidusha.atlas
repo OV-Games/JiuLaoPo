@@ -1,0 +1,104 @@
+
+meidusha.png
+size: 427, 224
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+s2
+  rotate: true
+  xy: 345, 166
+  size: 56, 80
+  orig: 56, 80
+  offset: 0, 0
+  index: -1
+s3
+  rotate: false
+  xy: 341, 31
+  size: 51, 59
+  orig: 51, 66
+  offset: 0, 0
+  index: -1
+s4
+  rotate: false
+  xy: 340, 92
+  size: 85, 44
+  orig: 86, 45
+  offset: 0, 0
+  index: -1
+s5
+  rotate: false
+  xy: 245, 61
+  size: 93, 75
+  orig: 96, 77
+  offset: 2, 1
+  index: -1
+s6
+  rotate: false
+  xy: 245, 19
+  size: 94, 40
+  orig: 94, 52
+  offset: 0, 9
+  index: -1
+s7
+  rotate: false
+  xy: 245, 138
+  size: 98, 84
+  orig: 98, 84
+  offset: 0, 0
+  index: -1
+she1
+  rotate: false
+  xy: 394, 40
+  size: 16, 24
+  orig: 18, 26
+  offset: 1, 1
+  index: -1
+she2
+  rotate: false
+  xy: 345, 138
+  size: 21, 26
+  orig: 23, 28
+  offset: 1, 1
+  index: -1
+she7
+  rotate: false
+  xy: 345, 138
+  size: 21, 26
+  orig: 23, 28
+  offset: 1, 1
+  index: -1
+she3
+  rotate: false
+  xy: 394, 66
+  size: 18, 24
+  orig: 20, 26
+  offset: 1, 1
+  index: -1
+she4
+  rotate: false
+  xy: 368, 140
+  size: 18, 24
+  orig: 20, 26
+  offset: 1, 1
+  index: -1
+she5
+  rotate: false
+  xy: 388, 145
+  size: 16, 19
+  orig: 18, 21
+  offset: 1, 1
+  index: -1
+she6
+  rotate: true
+  xy: 245, 3
+  size: 14, 25
+  orig: 17, 28
+  offset: 1, 1
+  index: -1
+tou
+  rotate: false
+  xy: 2, 2
+  size: 241, 220
+  orig: 243, 222
+  offset: 1, 1
+  index: -1

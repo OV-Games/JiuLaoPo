@@ -1,0 +1,46 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "blink",
+  "_duration": 2,
+  "sample": 10,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {},
+    "props": {
+      "opacity": [
+        {
+          "frame": 0,
+          "value": 0
+        },
+        {
+          "frame": 0.7,
+          "value": 199
+        },
+        {
+          "frame": 2,
+          "value": 0
+        }
+      ],
+      "scale": [
+        {
+          "frame": 0,
+          "value": {
+            "y": 0.976,
+            "z": 0.976,
+            "x": 0.976,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 2,
+          "value": {
+            "y": 1.22,
+            "z": 1.22,
+            "x": 1.22,
+            "__type__": "cc.Vec3"
+          }
+        }
+      ]
+    }
+  }
+}

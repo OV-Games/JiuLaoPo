@@ -1,0 +1,132 @@
+
+skeleton.png
+size: 221,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shadow
+  rotate: false
+  xy: 189, 143
+  size: 25, 26
+  orig: 30, 30
+  offset: 3, 2
+  index: -1
+圖層 3
+  rotate: false
+  xy: 118, 17
+  size: 76, 70
+  orig: 76, 70
+  offset: 0, 0
+  index: -1
+圖層 3 - 副本
+  rotate: false
+  xy: 113, 171
+  size: 89, 94
+  orig: 100, 200
+  offset: 7, 67
+  index: -1
+圖層 3 - 副本 (2)
+  rotate: true
+  xy: 2, 127
+  size: 138, 109
+  orig: 140, 200
+  offset: 1, 58
+  index: -1
+圖層 3 - 副本 (3)
+  rotate: false
+  xy: 113, 89
+  size: 74, 80
+  orig: 150, 150
+  offset: 38, 34
+  index: -1
+头 - 副本 (2)
+  rotate: true
+  xy: 2, 18
+  size: 107, 109
+  orig: 200, 200
+  offset: 46, 43
+  index: -1
+資料夾 2
+  rotate: true
+  xy: 2, 2
+  size: 14, 30
+  orig: 14, 30
+  offset: 0, 0
+  index: -1
+資料夾 2 - 副本
+  rotate: true
+  xy: 66, 4
+  size: 12, 29
+  orig: 14, 30
+  offset: 1, 0
+  index: -1
+資料夾 2 - 副本 (2)
+  rotate: true
+  xy: 34, 2
+  size: 14, 30
+  orig: 14, 30
+  offset: 0, 0
+  index: -1
+資料夾 2 - 副本 (2) - 副本
+  rotate: true
+  xy: 34, 2
+  size: 14, 30
+  orig: 14, 30
+  offset: 0, 0
+  index: -1
+資料夾 3
+  rotate: false
+  xy: 189, 110
+  size: 23, 31
+  orig: 23, 32
+  offset: 0, 0
+  index: -1
+資料夾 3 - 副本
+  rotate: false
+  xy: 196, 79
+  size: 23, 29
+  orig: 23, 32
+  offset: 0, 1
+  index: -1
+資料夾 4
+  rotate: true
+  xy: 97, 4
+  size: 12, 19
+  orig: 12, 19
+  offset: 0, 0
+  index: -1
+資料夾 4 - 副本
+  rotate: false
+  xy: 196, 58
+  size: 12, 19
+  orig: 12, 19
+  offset: 0, 0
+  index: -1
+資料夾 5
+  rotate: false
+  xy: 196, 37
+  size: 12, 19
+  orig: 12, 19
+  offset: 0, 0
+  index: -1
+資料夾 5 - 副本
+  rotate: false
+  xy: 196, 37
+  size: 12, 19
+  orig: 12, 19
+  offset: 0, 0
+  index: -1
+資料夾 5 - 副本 (2)
+  rotate: false
+  xy: 196, 16
+  size: 12, 19
+  orig: 12, 19
+  offset: 0, 0
+  index: -1
+資料夾 5 - 副本 (2) - 副本
+  rotate: false
+  xy: 196, 16
+  size: 12, 19
+  orig: 12, 19
+  offset: 0, 0
+  index: -1

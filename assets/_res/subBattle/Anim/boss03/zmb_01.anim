@@ -1,0 +1,70 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "zmb_01",
+  "_duration": 0.75,
+  "sample": 20,
+  "wrapMode": 2,
+  "curveData": {
+    "props": {
+      "anchorY": [
+        {
+          "frame": 0,
+          "value": 0
+        },
+        {
+          "frame": 0.1,
+          "value": 0
+        },
+        {
+          "frame": 0.35,
+          "value": -0.1
+        },
+        {
+          "frame": 0.75,
+          "value": 0
+        }
+      ],
+      "scale": [
+        {
+          "frame": 0,
+          "curve": "cubicInOut",
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 0.1,
+          "curve": "cubicInOut",
+          "value": {
+            "y": 0.95,
+            "z": 1,
+            "x": 1.05,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 0.35,
+          "curve": "cubicInOut",
+          "value": {
+            "y": 1.05,
+            "z": 1,
+            "x": 1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 0.75,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 1,
+            "__type__": "cc.Vec3"
+          }
+        }
+      ]
+    }
+  }
+}

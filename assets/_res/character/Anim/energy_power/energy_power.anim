@@ -1,0 +1,79 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "energy_power",
+  "_duration": 0.5,
+  "sample": 20,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "Sprite": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "3c5dc8ae-71d8-4303-be73-dc5ff716760f"
+                }
+              },
+              {
+                "frame": 0.05,
+                "value": {
+                  "__uuid__": "2387ed58-8c5e-4dae-9126-2a25f67cf1a2"
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__uuid__": "c7fc0557-fa02-48a4-91c4-811a96f62d10"
+                }
+              },
+              {
+                "frame": 0.15,
+                "value": {
+                  "__uuid__": "d8745d83-7c84-4d07-8596-7fe8d8350993"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "77e1de26-35e9-4e67-a913-bcbf65966542"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "f2aa8cf5-a63a-4bfd-8088-8f0a868d9cf9"
+                }
+              },
+              {
+                "frame": 0.3,
+                "value": {
+                  "__uuid__": "3d4cad26-e656-4fb2-86d2-bfe278fec5ae"
+                }
+              },
+              {
+                "frame": 0.35,
+                "value": {
+                  "__uuid__": "f9b92750-a1f1-4c19-9e61-c97f7b88147d"
+                }
+              },
+              {
+                "frame": 0.4,
+                "value": {
+                  "__uuid__": "a8b6f5f3-f714-4d71-8b5f-00b0f1ae7b8a"
+                }
+              },
+              {
+                "frame": 0.45,
+                "value": {
+                  "__uuid__": "95c55c2c-bd68-41ad-8c3a-464014673fe7"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

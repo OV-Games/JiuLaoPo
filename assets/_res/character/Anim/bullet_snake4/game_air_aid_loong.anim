@@ -1,0 +1,59 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_air_aid_loong",
+  "_duration": 3,
+  "sample": 10,
+  "events": [
+    {
+      "frame": 0.1,
+      "func": "playSound",
+      "params": [
+        "bomber"
+      ]
+    },
+    {
+      "frame": 1,
+      "func": "onStartBomb",
+      "params": []
+    }
+  ],
+  "curveData": {
+    "paths": {
+      "sprite": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255,
+              "curve": "constant"
+            }
+          ],
+          "x": [
+            {
+              "frame": 0,
+              "value": -400
+            },
+            {
+              "frame": 2.5,
+              "value": 2000
+            }
+          ]
+        }
+      },
+      "bombNode": {
+        "props": {
+          "x": [
+            {
+              "frame": 1,
+              "value": 0
+            },
+            {
+              "frame": 3,
+              "value": 1600
+            }
+          ]
+        }
+      }
+    }
+  }
+}

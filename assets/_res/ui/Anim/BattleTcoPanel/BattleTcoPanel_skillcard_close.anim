@@ -1,0 +1,56 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "BattleTcoPanel_skillcard_close",
+  "_duration": 0.25,
+  "sample": 40,
+  "curveData": {
+    "paths": {
+      "skillcard": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "frame": 0.075,
+              "curve": "cubicOut",
+              "value": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "frame": 0.125,
+              "curve": "cubicIn",
+              "value": [
+                50,
+                0,
+                0
+              ]
+            },
+            {
+              "frame": 0.25,
+              "value": [
+                -700,
+                0,
+                0
+              ]
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            }
+          ]
+        }
+      }
+    }
+  }
+}

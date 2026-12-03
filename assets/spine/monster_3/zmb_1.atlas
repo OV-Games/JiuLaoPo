@@ -1,0 +1,83 @@
+
+zmb_1.png
+size: 126,584
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1 拷贝
+  rotate: false
+  xy: 2, 149
+  size: 105, 101
+  orig: 105, 101
+  offset: 0, 0
+  index: -1
+2 拷贝
+  rotate: false
+  xy: 99, 311
+  size: 14, 31
+  orig: 14, 31
+  offset: 0, 0
+  index: -1
+3 拷贝
+  rotate: false
+  xy: 2, 2
+  size: 52, 83
+  orig: 100, 120
+  offset: 9, 17
+  index: -1
+4 拷贝
+  rotate: true
+  xy: 56, 22
+  size: 60, 66
+  orig: 61, 68
+  offset: 0, 2
+  index: -1
+5 拷贝
+  rotate: false
+  xy: 99, 344
+  size: 22, 29
+  orig: 22, 29
+  offset: 0, 0
+  index: -1
+6 拷贝
+  rotate: true
+  xy: 78, 84
+  size: 29, 33
+  orig: 53, 51
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 99, 375
+  size: 25, 26
+  orig: 30, 30
+  offset: 3, 2
+  index: -1
+w1
+  rotate: false
+  xy: 78, 115
+  size: 32, 32
+  orig: 35, 40
+  offset: 1, 5
+  index: -1
+图层 3
+  rotate: false
+  xy: 2, 403
+  size: 121, 179
+  orig: 127, 182
+  offset: 5, 1
+  index: -1
+图层 3 拷贝
+  rotate: false
+  xy: 2, 252
+  size: 95, 149
+  orig: 110, 182
+  offset: 14, 1
+  index: -1
+图层 3 拷贝 2
+  rotate: true
+  xy: 2, 87
+  size: 60, 74
+  orig: 94, 182
+  offset: 34, 0
+  index: -1

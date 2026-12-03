@@ -1,0 +1,219 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_bullet_mine_1",
+  "_duration": 1.0333333333333334,
+  "sample": 30,
+  "curveData": {
+    "paths": {
+      "sprite": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": [
+                0.007145877378435537,
+                0.4106976744186046,
+                0.58,
+                1
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": 0
+            },
+            {
+              "frame": 1,
+              "value": 0
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255,
+              "curve": "constant"
+            }
+          ]
+        }
+      },
+      "sprite/New Node": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": []
+          }
+        }
+      },
+      "sprite/New Node/sprite": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -3.226,
+                0,
+                0
+              ]
+            },
+            {
+              "frame": 0.13333333333333333,
+              "value": [
+                -3.226,
+                230,
+                0
+              ]
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": [
+                -3.226,
+                234,
+                0
+              ]
+            },
+            {
+              "frame": 1,
+              "value": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "18937e98-bd26-4081-a9b2-4addb3234d3e"
+                }
+              },
+              {
+                "frame": 1,
+                "value": {
+                  "__uuid__": "69310b10-f247-4097-995f-69af1050667d"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "sprite/New Node/sprite/lm_1_light": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 0
+            }
+          ],
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                0,
+                13.699,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "y": 1,
+                "z": 1,
+                "x": 1,
+                "__type__": "cc.Vec3"
+              }
+            }
+          ]
+        }
+      },
+      "sprite/default_radio_button_off": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 76
+            },
+            {
+              "frame": 0.13333333333333333,
+              "value": 69
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": 69
+            },
+            {
+              "frame": 1,
+              "value": 76
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "y": 2.163,
+                "z": 2.163,
+                "x": 4.846,
+                "__type__": "cc.Vec3"
+              }
+            },
+            {
+              "frame": 0.13333333333333333,
+              "value": {
+                "y": 1.544,
+                "z": 1.544,
+                "x": 3.459,
+                "__type__": "cc.Vec3"
+              }
+            },
+            {
+              "frame": 0.3,
+              "value": {
+                "y": 1.575,
+                "z": 1.575,
+                "x": 3.529,
+                "__type__": "cc.Vec3"
+              }
+            },
+            {
+              "frame": 0.5666666666666667,
+              "value": {
+                "y": 1.481,
+                "z": 1.481,
+                "x": 3.319,
+                "__type__": "cc.Vec3"
+              }
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": {
+                "y": 1.544,
+                "z": 1.544,
+                "x": 3.459,
+                "__type__": "cc.Vec3"
+              }
+            },
+            {
+              "frame": 1,
+              "value": {
+                "y": 2.163,
+                "z": 2.163,
+                "x": 4.846,
+                "__type__": "cc.Vec3"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

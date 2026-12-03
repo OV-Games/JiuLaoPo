@@ -1,0 +1,64 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_enermyspiderbomb",
+  "_duration": 0.25,
+  "sample": 20,
+  "curveData": {
+    "paths": {
+      "Sprite": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 0.15,
+              "value": 255
+            },
+            {
+              "frame": 0.25,
+              "value": 0
+            }
+          ]
+        },
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "35a39522-b0d7-4f3e-88b7-b114f12c17b7"
+                }
+              },
+              {
+                "frame": 0.05,
+                "value": {
+                  "__uuid__": "381d0fec-ee17-4976-909e-292676d7fc91"
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__uuid__": "614446f4-e3df-4190-a568-cfbd4d7d9e08"
+                }
+              },
+              {
+                "frame": 0.15,
+                "value": {
+                  "__uuid__": "6eadbd8a-cfd5-41ee-8ce5-b6965d122613"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "065e9a0c-0bf4-4b06-991f-34e7f0c0c456"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

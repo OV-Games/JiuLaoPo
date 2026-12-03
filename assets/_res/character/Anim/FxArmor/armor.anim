@@ -1,0 +1,94 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "armor",
+  "_duration": 0.6,
+  "sample": 20,
+  "events": [
+    {
+      "frame": 0.45,
+      "func": "",
+      "params": []
+    },
+    {
+      "frame": 0.45,
+      "func": "",
+      "params": []
+    },
+    {
+      "frame": 0.45,
+      "func": "",
+      "params": []
+    }
+  ],
+  "curveData": {
+    "paths": {
+      "itemparticle2": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "emissionRate": [
+              {
+                "frame": 0,
+                "value": 10
+              },
+              {
+                "frame": 0.3,
+                "value": 10
+              },
+              {
+                "frame": 0.6,
+                "value": 0
+              }
+            ]
+          }
+        }
+      },
+      "ui_ad_b_hero_as": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 220
+            },
+            {
+              "frame": 0.25,
+              "value": 226
+            },
+            {
+              "frame": 0.5,
+              "value": 0
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "y": 1.152,
+                "z": 1.152,
+                "x": 1.152,
+                "__type__": "cc.Vec3"
+              }
+            },
+            {
+              "frame": 0.05,
+              "value": {
+                "y": 4,
+                "z": 1.949,
+                "x": 4,
+                "__type__": "cc.Vec3"
+              }
+            },
+            {
+              "frame": 0.2,
+              "value": {
+                "y": 1.7,
+                "z": 1.108,
+                "x": 1.7,
+                "__type__": "cc.Vec3"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

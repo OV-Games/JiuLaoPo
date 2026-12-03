@@ -1,0 +1,33 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "battle_clear",
+  "_duration": 0.65,
+  "sample": 20,
+  "curveData": {
+    "paths": {
+      "Sprite": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -124,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.2,
+              "value": 300
+            },
+            {
+              "frame": 0.45,
+              "value": 350
+            },
+            {
+              "frame": 0.65,
+              "value": 868
+            }
+          ]
+        }
+      }
+    }
+  }
+}

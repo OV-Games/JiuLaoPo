@@ -1,0 +1,110 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "screw",
+  "_duration": 1.0714285714285714,
+  "sample": 14,
+  "events": [
+    {
+      "frame": 0.07142857142857142,
+      "func": "playSound",
+      "params": [
+        "ui_match3_grid"
+      ]
+    },
+    {
+      "frame": 0.6428571428571429,
+      "func": "onScrewOver",
+      "params": []
+    }
+  ],
+  "curveData": {
+    "paths": {
+      "Stick": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": true
+            },
+            {
+              "frame": 0.42857142857142855,
+              "value": false
+            }
+          ]
+        }
+      },
+      "Sprite": {
+        "props": {
+          "y": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.42857142857142855,
+              "value": 40
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.21428571428571427,
+              "value": 180
+            },
+            {
+              "frame": 0.42857142857142855,
+              "value": 360
+            }
+          ],
+          "active": [
+            {
+              "frame": 0,
+              "value": true
+            },
+            {
+              "frame": 0.42857142857142855,
+              "value": false
+            }
+          ]
+        }
+      },
+      "box": {
+        "props": {
+          "y": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.42857142857142855,
+              "value": 0,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1.0714285714285714,
+              "value": -400
+            }
+          ],
+          "active": [
+            {
+              "frame": 0,
+              "value": true,
+              "curve": "linear"
+            },
+            {
+              "frame": 1.0714285714285714,
+              "value": false
+            }
+          ]
+        }
+      }
+    },
+    "props": {
+      "position": [],
+      "opacity": []
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_hit1",
+  "_duration": 0.2,
+  "sample": 40,
+  "curveData": {
+    "paths": {
+      "Sprite": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                116.6,
+                -7.3
+              ]
+            }
+          ]
+        },
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "680e3069-8315-4928-99b7-5afc08ba50f2"
+                }
+              },
+              {
+                "frame": 0.025,
+                "value": {
+                  "__uuid__": "590c748d-be65-4c9d-a3fc-d06b6184b751"
+                }
+              },
+              {
+                "frame": 0.05,
+                "value": {
+                  "__uuid__": "9aa74eea-6f61-461b-bed6-99ad9602411b"
+                }
+              },
+              {
+                "frame": 0.075,
+                "value": {
+                  "__uuid__": "f1b6fd60-5317-44a0-860f-19d532df298b"
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__uuid__": "b5ff2ba0-16cd-402f-9da4-27ce46d1469c"
+                }
+              },
+              {
+                "frame": 0.125,
+                "value": {
+                  "__uuid__": "6ad34098-617a-4af0-9af1-eb0359a1c582"
+                }
+              },
+              {
+                "frame": 0.15,
+                "value": {
+                  "__uuid__": "44dfaef7-210c-4c50-bf89-73f8d0af526d"
+                }
+              },
+              {
+                "frame": 0.175,
+                "value": {
+                  "__uuid__": "01cccc5d-f5e3-4e17-a0eb-fcab088bbcf3"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

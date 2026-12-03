@@ -1,0 +1,57 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_bullet_saw_fly",
+  "_duration": 0.16666666666666666,
+  "sample": 30,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "Node/sprite": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": 360
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "y": 1,
+                "z": 2,
+                "x": 1,
+                "__type__": "cc.Vec3"
+              }
+            }
+          ]
+        }
+      },
+      "Node/default_radio_button_off": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "y": 4,
+                "z": 3.909,
+                "x": 4,
+                "__type__": "cc.Vec3"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

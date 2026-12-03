@@ -1,0 +1,13 @@
+{
+  "__type__": "cc.Material",
+  "_name": "gray-spine",
+  "_techniqueData": {
+    "0": {
+      "defines": {}
+    }
+  },
+  "_effectAsset": {
+    "__uuid__": "b3e74647-31a7-4908-89cf-bffef071b9a5"
+  },
+  "_techniqueIndex": 0
+}

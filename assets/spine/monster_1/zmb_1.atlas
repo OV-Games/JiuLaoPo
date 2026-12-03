@@ -1,0 +1,167 @@
+
+zmb_1.png
+size: 173,531
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1 拷贝
+  rotate: true
+  xy: 98, 123
+  size: 77, 70
+  orig: 77, 70
+  offset: 0, 0
+  index: -1
+1 拷贝 - 副本
+  rotate: true
+  xy: 2, 164
+  size: 118, 86
+  orig: 118, 86
+  offset: 0, 0
+  index: -1
+1 拷贝 - 副本 (2)
+  rotate: false
+  xy: 90, 202
+  size: 74, 80
+  orig: 74, 80
+  offset: 0, 0
+  index: -1
+1 拷贝 - 副本 (3)
+  rotate: true
+  xy: 2, 284
+  size: 117, 110
+  orig: 118, 113
+  offset: 1, 3
+  index: -1
+1 拷贝 - 副本 (31)
+  rotate: false
+  xy: 2, 66
+  size: 94, 96
+  orig: 94, 96
+  offset: 0, 0
+  index: -1
+2 拷贝
+  rotate: true
+  xy: 53, 11
+  size: 14, 30
+  orig: 14, 31
+  offset: 0, 0
+  index: -1
+2 拷贝 - 副本
+  rotate: false
+  xy: 85, 2
+  size: 14, 30
+  orig: 14, 31
+  offset: 0, 0
+  index: -1
+2 拷贝 - 副本 (2)
+  rotate: false
+  xy: 154, 22
+  size: 17, 31
+  orig: 20, 31
+  offset: 1, 0
+  index: -1
+3 拷贝
+  rotate: true
+  xy: 83, 34
+  size: 19, 34
+  orig: 20, 36
+  offset: 0, 0
+  index: -1
+3 拷贝 - 副本
+  rotate: true
+  xy: 119, 34
+  size: 19, 33
+  orig: 20, 36
+  offset: 1, 1
+  index: -1
+3 拷贝 - 副本 (2)
+  rotate: false
+  xy: 148, 331
+  size: 22, 36
+  orig: 26, 36
+  offset: 1, 0
+  index: -1
+4 拷贝
+  rotate: false
+  xy: 2, 14
+  size: 49, 50
+  orig: 49, 50
+  offset: 0, 0
+  index: -1
+4 拷贝 - 副本
+  rotate: true
+  xy: 120, 477
+  size: 52, 51
+  orig: 52, 51
+  offset: 0, 0
+  index: -1
+4 拷贝 - 副本 (2)
+  rotate: true
+  xy: 120, 369
+  size: 52, 51
+  orig: 52, 51
+  offset: 0, 0
+  index: -1
+4 拷贝 - 副本 (3)
+  rotate: false
+  xy: 2, 403
+  size: 116, 126
+  orig: 500, 500
+  offset: 187, 225
+  index: -1
+4 拷贝 - 副本 - 副本
+  rotate: true
+  xy: 120, 423
+  size: 52, 51
+  orig: 52, 51
+  offset: 0, 0
+  index: -1
+5 拷贝
+  rotate: false
+  xy: 143, 300
+  size: 22, 29
+  orig: 22, 29
+  offset: 0, 0
+  index: -1
+5 拷贝 - 副本
+  rotate: false
+  xy: 101, 3
+  size: 22, 29
+  orig: 22, 29
+  offset: 0, 0
+  index: -1
+6 拷贝
+  rotate: false
+  xy: 114, 299
+  size: 27, 34
+  orig: 53, 51
+  offset: 0, 1
+  index: -1
+6 拷贝 - 副本
+  rotate: false
+  xy: 53, 27
+  size: 28, 37
+  orig: 53, 51
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 125, 6
+  size: 25, 26
+  orig: 30, 30
+  offset: 3, 2
+  index: -1
+w1
+  rotate: false
+  xy: 114, 335
+  size: 32, 32
+  orig: 35, 40
+  offset: 1, 5
+  index: -1
+w1 - 副本
+  rotate: false
+  xy: 98, 55
+  size: 67, 66
+  orig: 70, 70
+  offset: 2, 3
+  index: -1

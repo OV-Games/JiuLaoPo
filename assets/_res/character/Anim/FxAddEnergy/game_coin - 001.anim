@@ -1,0 +1,72 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_coin - 001",
+  "_duration": 0.15,
+  "sample": 20,
+  "curveData": {
+    "paths": {
+      "Sprite": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                0,
+                33,
+                0
+              ]
+            },
+            {
+              "frame": 0.15,
+              "value": [
+                16,
+                65,
+                0
+              ]
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0,
+              "value": 8.42
+            },
+            {
+              "frame": 0.05,
+              "value": -10.755
+            },
+            {
+              "frame": 0.1,
+              "value": 34.132
+            },
+            {
+              "frame": 0.15,
+              "value": 0
+            }
+          ],
+          "color": [
+            {
+              "frame": 0,
+              "value": {
+                "b": 255,
+                "a": 255,
+                "r": 255,
+                "g": 255,
+                "__type__": "cc.Color"
+              }
+            },
+            {
+              "frame": 0.15,
+              "value": {
+                "b": 55,
+                "a": 255,
+                "r": 255,
+                "g": 55,
+                "__type__": "cc.Color"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

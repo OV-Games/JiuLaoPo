@@ -1,0 +1,76 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "no_bullet_tip",
+  "_duration": 7.1,
+  "sample": 10,
+  "wrapMode": 2,
+  "curveData": {
+    "props": {
+      "scale": [
+        {
+          "frame": 0,
+          "value": {
+            "y": 0,
+            "z": 1,
+            "x": 0,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 2.9,
+          "value": {
+            "y": 0,
+            "z": 1,
+            "x": 0,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 3,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 0.1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 3.1,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 6.9,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 7,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 0.1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 7.1,
+          "value": {
+            "y": 0,
+            "z": 1,
+            "x": 0,
+            "__type__": "cc.Vec3"
+          }
+        }
+      ]
+    }
+  }
+}

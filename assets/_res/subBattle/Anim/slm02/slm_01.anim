@@ -1,0 +1,70 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "slm_01",
+  "_duration": 0.75,
+  "sample": 20,
+  "wrapMode": 2,
+  "curveData": {
+    "props": {
+      "anchorY": [
+        {
+          "frame": 0,
+          "value": 0.2
+        },
+        {
+          "frame": 0.15,
+          "value": 0.2
+        },
+        {
+          "frame": 0.4,
+          "value": 0
+        },
+        {
+          "frame": 0.75,
+          "value": 0.2
+        }
+      ],
+      "scale": [
+        {
+          "frame": 0,
+          "curve": "cubicInOut",
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 0.15,
+          "curve": "cubicInOut",
+          "value": {
+            "y": 0.95,
+            "z": 1,
+            "x": 1.1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 0.4,
+          "curve": "cubicInOut",
+          "value": {
+            "y": 1.1,
+            "z": 1,
+            "x": 1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 0.75,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 1,
+            "__type__": "cc.Vec3"
+          }
+        }
+      ]
+    }
+  }
+}

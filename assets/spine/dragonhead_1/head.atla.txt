@@ -1,0 +1,55 @@
+
+head.png
+size: 761,230
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+db_0
+  rotate: true
+  xy: 190, 2
+  size: 226, 186
+  orig: 226, 186
+  offset: 0, 0
+  index: -1
+db_01
+  rotate: true
+  xy: 566, 16
+  size: 129, 81
+  orig: 207, 191
+  offset: 0, 0
+  index: -1
+db_01 - 副本 - 副本
+  rotate: true
+  xy: 697, 157
+  size: 71, 62
+  orig: 71, 62
+  offset: 0, 0
+  index: -1
+db_012
+  rotate: true
+  xy: 2, 2
+  size: 226, 186
+  orig: 226, 186
+  offset: 0, 0
+  index: -1
+db_012 - 副本
+  rotate: true
+  xy: 378, 2
+  size: 226, 186
+  orig: 226, 186
+  offset: 0, 0
+  index: -1
+db_031
+  rotate: false
+  xy: 566, 147
+  size: 129, 81
+  orig: 207, 191
+  offset: 0, 0
+  index: -1
+db_031 - 副本
+  rotate: true
+  xy: 649, 16
+  size: 129, 81
+  orig: 207, 191
+  offset: 0, 0
+  index: -1

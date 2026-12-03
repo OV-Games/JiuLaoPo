@@ -1,0 +1,89 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "dragon_head_hit",
+  "_duration": 0.25,
+  "wrapMode": 0,
+  "events": [
+    {
+      "frame": 0.25,
+      "func": "onAnimationFinished",
+      "params": []
+    }
+  ],
+  "curveData": {
+    "paths": {
+      "Sprite": {
+        "props": {
+          "position": []
+        }
+      },
+      "Sprite copy": {
+        "props": {
+          "position": []
+        }
+      },
+      "Sprite22": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": true
+            }
+          ]
+        }
+      }
+    },
+    "props": {
+      "position": [
+        {
+          "frame": 0,
+          "value": [
+            -10,
+            32.486,
+            0
+          ]
+        },
+        {
+          "frame": 0.05,
+          "value": [
+            -7,
+            34.486,
+            0
+          ]
+        },
+        {
+          "frame": 0.1,
+          "value": [
+            -6.536,
+            32.129,
+            0
+          ]
+        },
+        {
+          "frame": 0.15,
+          "value": [
+            -3.59,
+            32.238,
+            0
+          ]
+        },
+        {
+          "frame": 0.18333333333333332,
+          "value": [
+            -10.196,
+            33.377,
+            0
+          ]
+        },
+        {
+          "frame": 0.25,
+          "value": [
+            -10,
+            32.486,
+            0
+          ]
+        }
+      ]
+    }
+  }
+}

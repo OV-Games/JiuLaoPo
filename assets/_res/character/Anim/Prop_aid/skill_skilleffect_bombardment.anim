@@ -1,0 +1,121 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "skill_skilleffect_bombardment",
+  "_duration": 0.75,
+  "sample": 20,
+  "events": [
+    {
+      "frame": 0,
+      "func": "playSound",
+      "params": [
+        "bomber"
+      ]
+    },
+    {
+      "frame": 0.35,
+      "func": "onBomb",
+      "params": [
+        300,
+        806
+      ]
+    },
+    {
+      "frame": 0.55,
+      "func": "onBomb",
+      "params": [
+        450,
+        846
+      ]
+    },
+    {
+      "frame": 0.75,
+      "func": "onBomb",
+      "params": [
+        600,
+        806
+      ]
+    }
+  ],
+  "curveData": {
+    "paths": {
+      "Sprite_pln": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -229
+            },
+            {
+              "frame": 0.75,
+              "value": 885
+            }
+          ]
+        }
+      },
+      "Sprite_phone/Sprite_phonecall": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0.05,
+              "value": 0
+            },
+            {
+              "frame": 0.15,
+              "value": -15
+            },
+            {
+              "frame": 0.25,
+              "value": 0
+            },
+            {
+              "frame": 0.35,
+              "value": -15
+            },
+            {
+              "frame": 0.45,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Sprite_phone": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "y": 0.5,
+                "x": 0.5,
+                "__type__": "cc.Vec2"
+              }
+            },
+            {
+              "frame": 0.05,
+              "value": {
+                "y": 1,
+                "x": 1,
+                "__type__": "cc.Vec2"
+              }
+            },
+            {
+              "frame": 0.45,
+              "value": {
+                "y": 1,
+                "x": 1,
+                "__type__": "cc.Vec2"
+              }
+            },
+            {
+              "frame": 0.5,
+              "value": {
+                "y": 0,
+                "x": 0,
+                "__type__": "cc.Vec2"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

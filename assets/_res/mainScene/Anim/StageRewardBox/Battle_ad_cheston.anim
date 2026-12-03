@@ -1,0 +1,24 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "Battle_ad_cheston",
+  "_duration": 8.433333333333334,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "light": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 8.433333333333334,
+              "value": 360
+            }
+          ]
+        }
+      }
+    }
+  }
+}

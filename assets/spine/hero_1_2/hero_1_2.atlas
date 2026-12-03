@@ -1,0 +1,97 @@
+
+hero_1_2.png
+size: 643,91
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b_2/arm1_l_1
+  rotate: true
+  xy: 585, 4
+  size: 38, 19
+  orig: 40, 21
+  offset: 1, 1
+  index: -1
+b_2/arm1_l_2
+  rotate: false
+  xy: 496, 5
+  size: 20, 20
+  orig: 22, 22
+  offset: 1, 1
+  index: -1
+b_2/arm1_r_1
+  rotate: false
+  xy: 518, 2
+  size: 41, 19
+  orig: 43, 21
+  offset: 1, 1
+  index: -1
+b_2/arm1_r_2
+  rotate: false
+  xy: 606, 22
+  size: 20, 20
+  orig: 22, 22
+  offset: 1, 1
+  index: -1
+b_2/body1
+  rotate: false
+  xy: 599, 44
+  size: 42, 45
+  orig: 52, 48
+  offset: 9, 2
+  index: -1
+b_2/hair1
+  rotate: true
+  xy: 245, 5
+  size: 84, 131
+  orig: 87, 143
+  offset: 1, 1
+  index: -1
+b_2/head1
+  rotate: true
+  xy: 378, 3
+  size: 86, 116
+  orig: 88, 147
+  offset: 1, 30
+  index: -1
+b_2/leg1_l_1
+  rotate: false
+  xy: 523, 23
+  size: 22, 38
+  orig: 24, 41
+  offset: 1, 1
+  index: -1
+b_2/leg1_l_2
+  rotate: true
+  xy: 547, 38
+  size: 23, 35
+  orig: 26, 38
+  offset: 1, 1
+  index: -1
+b_2/leg1_r_1
+  rotate: false
+  xy: 496, 27
+  size: 25, 34
+  orig: 27, 36
+  offset: 1, 1
+  index: -1
+b_2/leg1_r_2
+  rotate: false
+  xy: 561, 2
+  size: 22, 34
+  orig: 24, 36
+  offset: 1, 1
+  index: -1
+b_2/sq_1
+  rotate: false
+  xy: 2, 4
+  size: 241, 85
+  orig: 243, 86
+  offset: 1, 0
+  index: -1
+b_2/yingzi
+  rotate: false
+  xy: 496, 63
+  size: 101, 26
+  orig: 103, 28
+  offset: 1, 1
+  index: -1

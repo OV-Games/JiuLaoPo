@@ -1,0 +1,61 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_gunfire2",
+  "_duration": 0.15,
+  "sample": 20,
+  "curveData": {
+    "paths": {
+      "Sprite2": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 120
+            },
+            {
+              "frame": 0.05,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Sprite": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                37,
+                -3
+              ]
+            }
+          ]
+        },
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "2dbaffbc-2c25-4c5a-b42a-53b451098734"
+                }
+              },
+              {
+                "frame": 0.05,
+                "value": {
+                  "__uuid__": "bb335715-c91d-4297-ad2a-4cd3eb2928b5"
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__uuid__": "76d998b6-4eda-4151-bfce-d8ff59f86a35"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

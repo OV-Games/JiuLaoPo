@@ -1,0 +1,41 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "battle_bottom_panel_bg",
+  "_duration": 14.433333333333334,
+  "sample": 30,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "ui_ad_b_hero_bd_b_l": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -315.736,
+                147.73,
+                0
+              ]
+            },
+            {
+              "frame": 0.7333333333333333,
+              "value": [
+                400.363,
+                -102.891,
+                0
+              ]
+            },
+            {
+              "frame": 14.433333333333334,
+              "value": [
+                400.363,
+                -102.891,
+                0
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

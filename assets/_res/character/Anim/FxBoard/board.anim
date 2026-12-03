@@ -1,0 +1,290 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "board",
+  "_duration": 1,
+  "sample": 30,
+  "events": [
+    {
+      "frame": 0.03333333333333333,
+      "func": "playSound",
+      "params": [
+        "ui_syn_LvUp"
+      ]
+    }
+  ],
+  "curveData": {
+    "paths": {
+      "hechengparticle/itemparticle3": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": false
+            },
+            {
+              "frame": 0.03333333333333333,
+              "value": true
+            },
+            {
+              "frame": 1,
+              "value": true
+            }
+          ]
+        },
+        "comps": {
+          "cc.ParticleSystem": {
+            "emissionRate": [
+              {
+                "frame": 0,
+                "value": 0,
+                "curve": "constant"
+              },
+              {
+                "frame": 0.03333333333333333,
+                "value": 20
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": 20
+              },
+              {
+                "frame": 0.4,
+                "value": 0,
+                "curve": "constant"
+              }
+            ]
+          }
+        }
+      },
+      "New Sprite": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": true
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": false
+            }
+          ]
+        },
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "9e77ed2a-1f91-4f80-8f67-ad2fde798f6b"
+                }
+              },
+              {
+                "frame": 0.03333333333333333,
+                "value": {
+                  "__uuid__": "43ae070c-3667-4904-899f-da72a7e72eb8"
+                }
+              },
+              {
+                "frame": 0.06666666666666667,
+                "value": {
+                  "__uuid__": "4e8b24cd-420e-482f-95d6-895ff22fe6cc"
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__uuid__": "058fd1da-4a48-4eae-989d-5ec28df8757a"
+                }
+              },
+              {
+                "frame": 0.13333333333333333,
+                "value": {
+                  "__uuid__": "a00d9b3b-080b-420e-9029-558c8464f739"
+                }
+              },
+              {
+                "frame": 0.16666666666666666,
+                "value": {
+                  "__uuid__": "4b95fd72-27a2-4cd9-84df-527716ed967d"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "ab6d6b0c-7448-42da-a7cc-8fd974ffc5bb"
+                }
+              },
+              {
+                "frame": 0.23333333333333334,
+                "value": {
+                  "__uuid__": "bf6b5c6d-4441-4c90-987f-b05ff53e9d40"
+                }
+              },
+              {
+                "frame": 0.26666666666666666,
+                "value": {
+                  "__uuid__": "0aca8b30-db58-4635-91a4-29251633e992"
+                }
+              },
+              {
+                "frame": 0.3,
+                "value": {
+                  "__uuid__": "2b3b3130-4ddc-4081-b58f-a354eb1bee6c"
+                }
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": {
+                  "__uuid__": "0b11ba19-0390-487a-bd98-0923218ab020"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "hechengparticle/itemparticle": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "emissionRate": [
+              {
+                "frame": 0,
+                "value": 0,
+                "curve": "constant"
+              },
+              {
+                "frame": 0.03333333333333333,
+                "value": 50
+              },
+              {
+                "frame": 0.26666666666666666,
+                "value": 50
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": 0
+              }
+            ],
+            "startColor": [
+              {
+                "frame": 0,
+                "value": {
+                  "b": 255,
+                  "a": 255,
+                  "r": 255,
+                  "g": 255,
+                  "__type__": "cc.Color"
+                }
+              }
+            ],
+            "startColorVar": [
+              {
+                "frame": 0,
+                "value": {
+                  "b": 255,
+                  "a": 255,
+                  "r": 255,
+                  "g": 255,
+                  "__type__": "cc.Color"
+                }
+              }
+            ],
+            "endColor": [
+              {
+                "frame": 0,
+                "value": {
+                  "b": 255,
+                  "a": 255,
+                  "r": 0,
+                  "g": 255,
+                  "__type__": "cc.Color"
+                }
+              }
+            ],
+            "endColorVar": [
+              {
+                "frame": 0,
+                "value": {
+                  "b": 255,
+                  "a": 255,
+                  "r": 0,
+                  "g": 255,
+                  "__type__": "cc.Color"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "hechengparticle/itemparticle2": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "emissionRate": [
+              {
+                "frame": 0,
+                "value": 0,
+                "curve": "constant"
+              },
+              {
+                "frame": 0.06666666666666667,
+                "value": -1,
+                "curve": "constant"
+              },
+              {
+                "frame": 0.13333333333333333,
+                "value": 0
+              }
+            ],
+            "startColor": [
+              {
+                "frame": 0,
+                "value": {
+                  "b": 255,
+                  "a": 255,
+                  "r": 255,
+                  "g": 255,
+                  "__type__": "cc.Color"
+                }
+              }
+            ],
+            "startColorVar": [
+              {
+                "frame": 0,
+                "value": {
+                  "b": 255,
+                  "a": 255,
+                  "r": 255,
+                  "g": 255,
+                  "__type__": "cc.Color"
+                }
+              }
+            ],
+            "endColor": [
+              {
+                "frame": 0,
+                "value": {
+                  "b": 255,
+                  "a": 255,
+                  "r": 255,
+                  "g": 255,
+                  "__type__": "cc.Color"
+                }
+              }
+            ],
+            "endColorVar": [
+              {
+                "frame": 0,
+                "value": {
+                  "b": 255,
+                  "a": 255,
+                  "r": 0,
+                  "g": 255,
+                  "__type__": "cc.Color"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

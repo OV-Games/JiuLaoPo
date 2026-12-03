@@ -1,0 +1,166 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_gunfire3",
+  "_duration": 0.7,
+  "sample": 20,
+  "curveData": {
+    "paths": {
+      "Sprite2": {
+        "props": {
+          "scaleX": [
+            {
+              "frame": 0,
+              "value": 0.5
+            },
+            {
+              "frame": 0.25,
+              "value": 1.5
+            },
+            {
+              "frame": 0.65,
+              "value": 2
+            }
+          ],
+          "scaleY": [
+            {
+              "frame": 0,
+              "value": 0.5
+            },
+            {
+              "frame": 0.65,
+              "value": 2
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.25,
+              "value": 255
+            },
+            {
+              "frame": 0.65,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Sprite3": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.05,
+              "value": 150
+            },
+            {
+              "frame": 0.1,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Sprite": {
+        "props": {
+          "position": []
+        },
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "2eea2d85-cd78-4c07-aa5f-c1539b1dcd97"
+                }
+              },
+              {
+                "frame": 0.05,
+                "value": {
+                  "__uuid__": "3b44b508-a6d0-4e4b-bc30-de5ab2316b9f"
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__uuid__": "22d0ce1c-4918-4a40-9e6f-819df3a4e0b7"
+                }
+              },
+              {
+                "frame": 0.15,
+                "value": {
+                  "__uuid__": "5b3d8c27-92ee-4135-87d9-326f03f73fd6"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "f971cdb8-f23c-4e4d-a1d2-d745aaa3d47a"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "4b569c6c-a427-48a1-9729-d38672cbc7b6"
+                }
+              },
+              {
+                "frame": 0.3,
+                "value": {
+                  "__uuid__": "9dfcdbbd-990b-48d1-9925-ef60c1146ac2"
+                }
+              },
+              {
+                "frame": 0.35,
+                "value": {
+                  "__uuid__": "31f9490a-39c8-47d9-a6f8-cafe7421c5fd"
+                }
+              },
+              {
+                "frame": 0.4,
+                "value": {
+                  "__uuid__": "d8007f9f-a9bf-4625-8b8a-8674f515a0f4"
+                }
+              },
+              {
+                "frame": 0.45,
+                "value": {
+                  "__uuid__": "2dbc5bef-e7e9-4cb5-9ef4-dc7badb482dc"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "772c5ae3-2e84-4517-bc69-b43c26dde4b3"
+                }
+              },
+              {
+                "frame": 0.55,
+                "value": {
+                  "__uuid__": "2803c7c9-9431-401f-b6d0-3b375a65d3cd"
+                }
+              },
+              {
+                "frame": 0.6,
+                "value": {
+                  "__uuid__": "cf4a7d50-a01d-47bd-826c-76df1717280d"
+                }
+              },
+              {
+                "frame": 0.65,
+                "value": {
+                  "__uuid__": "70714394-6885-4f08-9ff9-4a110f14d801"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

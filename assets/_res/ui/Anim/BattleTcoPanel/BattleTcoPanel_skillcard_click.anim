@@ -1,0 +1,58 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "BattleTcoPanel_skillcard_click",
+  "_duration": 0.25,
+  "sample": 40,
+  "curveData": {
+    "paths": {
+      "skillcard": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 0.125,
+              "value": 255,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.25,
+              "value": 0
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "curve": "cubicOut",
+              "value": {
+                "y": 1,
+                "x": 1,
+                "__type__": "cc.Vec2"
+              }
+            },
+            {
+              "frame": 0.25,
+              "value": {
+                "y": 1.5,
+                "x": 1.5,
+                "__type__": "cc.Vec2"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

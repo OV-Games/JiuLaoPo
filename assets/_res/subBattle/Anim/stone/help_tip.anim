@@ -1,0 +1,204 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "help_tip",
+  "_duration": 53.6,
+  "sample": 10,
+  "events": [
+    {
+      "frame": 1.7,
+      "func": "playSound",
+      "params": [
+        "ui_match3_help"
+      ]
+    },
+    {
+      "frame": 50.1,
+      "func": "playSound",
+      "params": [
+        "ui_match3_help2"
+      ]
+    }
+  ],
+  "curveData": {
+    "paths": {
+      "Label": {
+        "comps": {
+          "cc.Label": {
+            "string": [
+              {
+                "frame": 0,
+                "value": "救命啊！！ (>_<)"
+              },
+              {
+                "frame": 9,
+                "value": "我快不行了！！ (>_<)"
+              },
+              {
+                "frame": 9.1,
+                "value": "我快不行了！ (>_<)"
+              }
+            ]
+          }
+        },
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "constant"
+            },
+            {
+              "frame": 12,
+              "value": 50
+            }
+          ]
+        }
+      },
+      "Frame": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "constant"
+            },
+            {
+              "frame": 12,
+              "value": 50
+            }
+          ]
+        }
+      }
+    },
+    "props": {
+      "scale": [
+        {
+          "frame": 0,
+          "value": {
+            "y": 0,
+            "z": 1,
+            "x": 0,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 1.4,
+          "value": {
+            "y": 0,
+            "z": 1,
+            "x": 0,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 1.5,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 0.1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 1.6,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 4.9,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 5,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 0.1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 5.1,
+          "value": {
+            "y": 0,
+            "z": 1,
+            "x": 0,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 48.5,
+          "value": {
+            "y": 0,
+            "z": 1,
+            "x": 0,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 49.9,
+          "value": {
+            "y": 0,
+            "z": 1,
+            "x": 0,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 50,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 0.1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 50.1,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 53.4,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 53.5,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 0.1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 53.6,
+          "value": {
+            "y": 0,
+            "z": 1,
+            "x": 0,
+            "__type__": "cc.Vec3"
+          }
+        }
+      ]
+    }
+  }
+}

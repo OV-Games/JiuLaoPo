@@ -1,0 +1,24 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "button_jumping_left",
+  "_duration": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "props": {
+      "x": [
+        {
+          "frame": 0,
+          "value": -200
+        },
+        {
+          "frame": 0.3333333333333333,
+          "value": -210
+        },
+        {
+          "frame": 1,
+          "value": -200
+        }
+      ]
+    }
+  }
+}

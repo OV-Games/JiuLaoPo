@@ -1,0 +1,24 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "battle_se_lose",
+  "_duration": 0.8333333333333334,
+  "wrapMode": 2,
+  "curveData": {
+    "props": {
+      "angle": [
+        {
+          "frame": 0,
+          "value": -30
+        },
+        {
+          "frame": 0.4166666666666667,
+          "value": -40
+        },
+        {
+          "frame": 0.8333333333333334,
+          "value": -30
+        }
+      ]
+    }
+  }
+}

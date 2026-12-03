@@ -1,0 +1,27 @@
+
+zmb_2.png
+size: 283, 83
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+1 拷贝
+  rotate: false
+  xy: 1, 1
+  size: 126, 81
+  orig: 126, 84
+  offset: 0, 0
+  index: -1
+1 拷贝1
+  rotate: false
+  xy: 129, 1
+  size: 126, 81
+  orig: 126, 84
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 257, 56
+  size: 25, 26
+  orig: 30, 30
+  offset: 3, 2
+  index: -1

@@ -1,0 +1,15 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "boss_01",
+  "sample": 30,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "Spine": {
+        "props": {
+          "y": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_gunfire_piercing2",
+  "_duration": 0.1,
+  "sample": 40,
+  "curveData": {
+    "paths": {
+      "Sprite2": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 120
+            },
+            {
+              "frame": 0.1,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Sprite": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "2c4aff65-4886-4d2b-9f04-fc83c3d38095"
+                }
+              },
+              {
+                "frame": 0.05,
+                "value": {
+                  "__uuid__": "b39039cb-4804-43ab-a72d-a5c3218da978"
+                }
+              }
+            ]
+          }
+        },
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                5,
+                0
+              ]
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 150,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.025,
+              "value": 255
+            },
+            {
+              "frame": 0.075,
+              "value": 255
+            },
+            {
+              "frame": 0.1,
+              "value": 0
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "curve": "constant",
+              "value": {
+                "y": 0.5,
+                "x": 0.5,
+                "__type__": "cc.Vec2"
+              }
+            },
+            {
+              "frame": 0.025,
+              "curve": "constant",
+              "value": {
+                "y": 1.2,
+                "x": 1.2,
+                "__type__": "cc.Vec2"
+              }
+            },
+            {
+              "frame": 0.05,
+              "curve": "constant",
+              "value": {
+                "y": 1.2,
+                "x": 1.2,
+                "__type__": "cc.Vec2"
+              }
+            },
+            {
+              "frame": 0.075,
+              "curve": "constant",
+              "value": {
+                "y": 0.5,
+                "x": 0.8,
+                "__type__": "cc.Vec2"
+              }
+            },
+            {
+              "frame": 0.1,
+              "value": {
+                "y": 0.5,
+                "x": 0.5,
+                "__type__": "cc.Vec2"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

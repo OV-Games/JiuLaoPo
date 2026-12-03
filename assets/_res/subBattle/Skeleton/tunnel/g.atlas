@@ -1,0 +1,27 @@
+
+g.png
+size: 322, 73
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+pjp_11_3 拷贝
+  rotate: false
+  xy: 1, 2
+  size: 133, 70
+  orig: 133, 73
+  offset: 0, 2
+  index: -1
+pjp_12_3
+  rotate: true
+  xy: 136, 6
+  size: 66, 112
+  orig: 67, 112
+  offset: 1, 0
+  index: -1
+组 13 拷贝
+  rotate: false
+  xy: 250, 1
+  size: 71, 71
+  orig: 71, 71
+  offset: 0, 0
+  index: -1

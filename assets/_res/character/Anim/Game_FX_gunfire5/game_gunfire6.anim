@@ -1,0 +1,104 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_gunfire6",
+  "_duration": 0.35,
+  "sample": 20,
+  "curveData": {
+    "paths": {
+      "Sprite2": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 120
+            },
+            {
+              "frame": 0.2,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Sprite": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                200,
+                10,
+                0
+              ]
+            },
+            {
+              "frame": 0.2,
+              "value": [
+                200,
+                10,
+                0
+              ]
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 0.35,
+              "value": 0
+            }
+          ]
+        },
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "97fa1879-0924-4e6c-9f00-f99221d30300"
+                }
+              },
+              {
+                "frame": 0.05,
+                "value": {
+                  "__uuid__": "0b24b680-7363-4e6a-bceb-050f025ad3fd"
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__uuid__": "70cf311a-0209-4501-ab90-14cea1715e93"
+                }
+              },
+              {
+                "frame": 0.15,
+                "value": {
+                  "__uuid__": "b7e56e48-75bf-497a-8228-efa8d9346131"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "9ce8fe51-ec97-42bd-82b6-f21f8f388706"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "6cbe7a80-dd4b-48f0-b0d9-08a4781ef5c0"
+                }
+              },
+              {
+                "frame": 0.3,
+                "value": {
+                  "__uuid__": "002e8a5e-df18-46a9-96c1-891d7352a42d"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

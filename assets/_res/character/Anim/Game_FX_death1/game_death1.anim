@@ -1,0 +1,83 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_death1",
+  "_duration": 0.45,
+  "sample": 20,
+  "curveData": {
+    "paths": {
+      "Sprite": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                51,
+                19
+              ]
+            }
+          ]
+        },
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "4e8ed6fe-b9e2-4a4e-b3e1-1f972811bce9"
+                }
+              },
+              {
+                "frame": 0.05,
+                "value": {
+                  "__uuid__": "c1ca40ac-5771-4005-96fb-41a571fffa05"
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__uuid__": "a81027ae-2c68-45c9-95a8-d8a741ead94a"
+                }
+              },
+              {
+                "frame": 0.15,
+                "value": {
+                  "__uuid__": "1ce72e8c-7c71-49a5-9d65-bee87b5c0201"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "648ca1f8-3879-451e-8fb4-207e6a53943e"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "8e856ec9-2bbc-4886-ad22-4325f1c99e9f"
+                }
+              },
+              {
+                "frame": 0.3,
+                "value": {
+                  "__uuid__": "79a94e4c-b079-4664-aa74-fc4a23d53a5f"
+                }
+              },
+              {
+                "frame": 0.35,
+                "value": {
+                  "__uuid__": "e8ab024f-3a89-45fd-b57e-62ce312ae88d"
+                }
+              },
+              {
+                "frame": 0.4,
+                "value": {
+                  "__uuid__": "e93a55a0-043d-438f-b6f9-f36a232ca206"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

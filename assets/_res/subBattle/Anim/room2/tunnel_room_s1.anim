@@ -1,0 +1,21 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "tunnel_room_s1",
+  "_duration": 45,
+  "sample": 10,
+  "wrapMode": 0,
+  "curveData": {
+    "props": {
+      "x": [
+        {
+          "frame": 0,
+          "value": 262.841
+        },
+        {
+          "frame": 45,
+          "value": 640
+        }
+      ]
+    }
+  }
+}

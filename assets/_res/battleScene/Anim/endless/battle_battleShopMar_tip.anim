@@ -1,0 +1,43 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "battle_battleShopMar_tip",
+  "_duration": 1,
+  "sample": 30,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {},
+    "props": {
+      "scale": [
+        {
+          "frame": 0,
+          "curve": "linear",
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 0.5,
+          "curve": "linear",
+          "value": {
+            "y": 0.95,
+            "z": 1,
+            "x": 0.95,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 1,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 1,
+            "__type__": "cc.Vec3"
+          }
+        }
+      ]
+    }
+  }
+}

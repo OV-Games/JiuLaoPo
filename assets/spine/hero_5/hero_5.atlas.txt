@@ -1,0 +1,118 @@
+
+hero_5.png
+size: 261,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm1 - 副本
+  rotate: true
+  xy: 189, 54
+  size: 26, 17
+  orig: 27, 22
+  offset: 0, 1
+  index: -1
+arm2
+  rotate: false
+  xy: 212, 3
+  size: 16, 19
+  orig: 23, 23
+  offset: 5, 2
+  index: -1
+body5
+  rotate: false
+  xy: 212, 24
+  size: 44, 56
+  orig: 44, 56
+  offset: 0, 0
+  index: -1
+body5_1 - 副本
+  rotate: true
+  xy: 85, 2
+  size: 40, 46
+  orig: 66, 84
+  offset: 19, 15
+  index: -1
+body5_1
+  rotate: true
+  xy: 85, 2
+  size: 40, 46
+  orig: 66, 84
+  offset: 19, 15
+  index: -1
+body5_1 - 副本 (2)
+  rotate: true
+  xy: 85, 2
+  size: 40, 46
+  orig: 66, 84
+  offset: 19, 15
+  index: -1
+e
+  rotate: true
+  xy: 189, 82
+  size: 58, 70
+  orig: 60, 76
+  offset: 0, 3
+  index: -1
+hand1
+  rotate: true
+  xy: 230, 5
+  size: 17, 15
+  orig: 26, 25
+  offset: 2, 6
+  index: -1
+head2
+  rotate: false
+  xy: 2, 44
+  size: 75, 96
+  orig: 75, 96
+  offset: 0, 0
+  index: -1
+leg2_a2
+  rotate: false
+  xy: 161, 9
+  size: 22, 33
+  orig: 23, 35
+  offset: 1, 0
+  index: -1
+leg2_b
+  rotate: false
+  xy: 133, 8
+  size: 26, 34
+  orig: 27, 38
+  offset: 0, 2
+  index: -1
+null
+  rotate: false
+  xy: 2, 4
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 185, 16
+  size: 25, 26
+  orig: 30, 30
+  offset: 3, 2
+  index: -1
+w1
+  rotate: false
+  xy: 2, 7
+  size: 81, 35
+  orig: 102, 70
+  offset: 13, 23
+  index: -1
+w1 - 副本 (2)
+  rotate: false
+  xy: 79, 93
+  size: 108, 47
+  orig: 150, 70
+  offset: 10, 15
+  index: -1
+w1 - 副本 (2) - 副本
+  rotate: false
+  xy: 79, 44
+  size: 108, 47
+  orig: 150, 70
+  offset: 10, 15
+  index: -1

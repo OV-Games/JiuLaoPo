@@ -1,0 +1,132 @@
+[
+  {
+    "__type__": "cc.Prefab",
+    "_name": "spraybullet_stone",
+    "data": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "spraybullet_stone",
+    "_groupIndex": 4,
+    "_children": [
+      {
+        "__id__": 2
+      }
+    ],
+    "_components": [
+      {
+        "__id__": 5
+      },
+      {
+        "__id__": 6
+      },
+      {
+        "__id__": 7
+      }
+    ],
+    "_prefab": {
+      "__id__": 8
+    },
+    "groupIndex": 4,
+    "_id": "22a16a53-bf1b-4336-ba4a-4ab7858a39ec"
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "Sprite",
+    "_parent": {
+      "__id__": 1
+    },
+    "_components": [
+      {
+        "__id__": 3
+      }
+    ],
+    "_prefab": {
+      "__id__": 4
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 35,
+      "height": 40
+    }
+  },
+  {
+    "__type__": "cc.Sprite",
+    "_sizeMode": 2,
+    "_isTrimmedMode": false,
+    "_materials": [
+      {
+        "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+      }
+    ],
+    "_spriteFrame": {
+      "__uuid__": "193638a1-0034-4e42-8613-78f4ba23cdfc"
+    },
+    "node": {
+      "__id__": 2
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "fileId": "0dJ+TlxglOfJ4X5fx570aW",
+    "root": {
+      "__id__": 1
+    },
+    "asset": {
+      "__id__": 0
+    }
+  },
+  {
+    "__type__": "cc.Animation",
+    "node": {
+      "__id__": 1
+    },
+    "_clips": [
+      {
+        "__uuid__": "6b6007e0-59b3-4962-a1b6-09f6884b6cfa"
+      }
+    ],
+    "_defaultClip": {
+      "__uuid__": "6b6007e0-59b3-4962-a1b6-09f6884b6cfa"
+    }
+  },
+  {
+    "__type__": "cc.CircleCollider",
+    "tag": 16,
+    "_radius": 16,
+    "_offset": {
+      "__type__": "cc.Vec2",
+      "x": 12,
+      "y": 0
+    },
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "f369eOGMBJDnZMXbyqTdPxc",
+    "animation": {
+      "__id__": 5
+    },
+    "spriteNode": {
+      "__id__": 1
+    },
+    "rootNode": {
+      "__id__": 1
+    },
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "asset": {
+      "__id__": 0
+    },
+    "root": {
+      "__id__": 1
+    }
+  }
+]

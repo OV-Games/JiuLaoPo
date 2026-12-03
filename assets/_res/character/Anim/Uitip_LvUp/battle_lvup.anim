@@ -1,0 +1,59 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "battle_lvup",
+  "_duration": 1.45,
+  "sample": 20,
+  "events": [
+    {
+      "frame": 0.25,
+      "func": "playSound",
+      "params": [
+        "flyout"
+      ]
+    }
+  ],
+  "curveData": {
+    "paths": {
+      "Sprite": {
+        "props": {
+          "x": [
+            {
+              "frame": 0.15,
+              "value": -300,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.35,
+              "value": 290,
+              "curve": "linear"
+            },
+            {
+              "frame": 1.25,
+              "value": 350,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1.45,
+              "value": 940
+            }
+          ]
+        }
+      },
+      "Sprite/Spritetxt": {
+        "props": {
+          "x": [
+            {
+              "frame": 0.25,
+              "value": -30,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.4,
+              "value": 0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

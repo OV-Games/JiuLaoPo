@@ -1,0 +1,75 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "BattleTcoPanel_skillcard_in",
+  "_duration": 0.375,
+  "sample": 40,
+  "events": [
+    {
+      "frame": 0.375,
+      "func": "onPlayJianTouAnim",
+      "params": []
+    }
+  ],
+  "curveData": {
+    "paths": {
+      "skillcard": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "curve": "cubicIn",
+              "value": [
+                -700,
+                0,
+                0
+              ]
+            },
+            {
+              "frame": 0.125,
+              "curve": "cubicOut",
+              "value": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "frame": 0.2,
+              "curve": "cubicIn",
+              "value": [
+                50,
+                0,
+                0
+              ]
+            },
+            {
+              "frame": 0.25,
+              "curve": "cubicOut",
+              "value": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "y": 1,
+                "x": 1,
+                "__type__": "cc.Vec2"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,125 @@
+[
+  {
+    "__type__": "cc.Prefab",
+    "_name": "NumberTip",
+    "data": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "NumberTip",
+    "_groupIndex": 8,
+    "_children": [
+      {
+        "__id__": 2
+      }
+    ],
+    "_components": [
+      {
+        "__id__": 5
+      },
+      {
+        "__id__": 6
+      }
+    ],
+    "_prefab": {
+      "__id__": 7
+    },
+    "groupIndex": 8,
+    "_id": "d8b839ca-8bbc-496c-a501-5b8b78fb4067"
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "Tip",
+    "_groupIndex": 8,
+    "_parent": {
+      "__id__": 1
+    },
+    "_components": [
+      {
+        "__id__": 3
+      }
+    ],
+    "_prefab": {
+      "__id__": 4
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 54,
+      "height": 40
+    },
+    "groupIndex": 8
+  },
+  {
+    "__type__": "cc.Label",
+    "_string": "11",
+    "_fontSize": 34,
+    "_isSystemFontUsed": false,
+    "_N$horizontalAlign": 1,
+    "_N$verticalAlign": 1,
+    "node": {
+      "__id__": 2
+    },
+    "_materials": [
+      {
+        "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+      }
+    ],
+    "_N$file": {
+      "__uuid__": "ab75f883-844f-4fe1-b8bd-a463dc3a4184"
+    },
+    "_N$string": "11"
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "fileId": "43KKN48FhMzLXjnled5PUb",
+    "root": {
+      "__id__": 1
+    },
+    "asset": {
+      "__id__": 0
+    }
+  },
+  {
+    "__type__": "cc.Animation",
+    "node": {
+      "__id__": 1
+    },
+    "_clips": [
+      {
+        "__uuid__": "86279493-3598-4c67-bd09-5489eebd90b9"
+      }
+    ],
+    "_defaultClip": {
+      "__uuid__": "86279493-3598-4c67-bd09-5489eebd90b9"
+    }
+  },
+  {
+    "__type__": "717b6tTJJxPS7SMhwfFbNty",
+    "tipLabel": {
+      "__id__": 3
+    },
+    "animation": {
+      "__id__": 5
+    },
+    "spriteNode": {
+      "__id__": 2
+    },
+    "rootNode": {
+      "__id__": 1
+    },
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "asset": {
+      "__id__": 0
+    },
+    "root": {
+      "__id__": 1
+    }
+  }
+]

@@ -1,0 +1,90 @@
+
+skeleton.png
+size: 652,1025
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/shadow
+  rotate: true
+  xy: 594, 494
+  size: 25, 26
+  orig: 30, 30
+  offset: 3, 2
+  index: -1
+头
+  rotate: true
+  xy: 343, 168
+  size: 165, 210
+  orig: 165, 210
+  offset: 0, 0
+  index: -1
+头 - 副本
+  rotate: true
+  xy: 343, 7
+  size: 159, 179
+  orig: 159, 179
+  offset: 0, 0
+  index: -1
+头 - 副本 (2)
+  rotate: true
+  xy: 365, 335
+  size: 184, 227
+  orig: 184, 227
+  offset: 0, 0
+  index: -1
+資料夾 1
+  rotate: false
+  xy: 555, 223
+  size: 95, 110
+  orig: 97, 110
+  offset: 0, 0
+  index: -1
+資料夾 1 - 副本
+  rotate: false
+  xy: 555, 111
+  size: 92, 110
+  orig: 97, 110
+  offset: 1, 0
+  index: -1
+資料夾 2
+  rotate: true
+  xy: 379, 857
+  size: 166, 267
+  orig: 166, 267
+  offset: 0, 0
+  index: -1
+資料夾 2 - 副本
+  rotate: true
+  xy: 379, 689
+  size: 166, 267
+  orig: 166, 267
+  offset: 0, 0
+  index: -1
+資料夾 2 - 副本 (2)
+  rotate: true
+  xy: 379, 521
+  size: 166, 267
+  orig: 166, 267
+  offset: 0, 0
+  index: -1
+身体
+  rotate: false
+  xy: 2, 2
+  size: 339, 343
+  orig: 339, 343
+  offset: 0, 0
+  index: -1
+身体 - 副本
+  rotate: true
+  xy: 2, 347
+  size: 338, 361
+  orig: 338, 361
+  offset: 0, 0
+  index: -1
+身体 - 副本 (2)
+  rotate: true
+  xy: 2, 687
+  size: 336, 375
+  orig: 336, 375
+  offset: 0, 0
+  index: -1

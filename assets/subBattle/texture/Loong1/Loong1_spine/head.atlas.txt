@@ -1,0 +1,13 @@
+
+head.png
+size: 133, 85
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+db_031
+  rotate: false
+  xy: 2, 2
+  size: 129, 81
+  orig: 207, 191
+  offset: 0, 0
+  index: -1

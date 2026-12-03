@@ -1,0 +1,83 @@
+
+skeleton.png
+size: 453,175
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/hairb_b
+  rotate: false
+  xy: 156, 35
+  size: 93, 138
+  orig: 93, 138
+  offset: 0, 0
+  index: -1
+images/hairb_b - 副本
+  rotate: false
+  xy: 251, 36
+  size: 93, 137
+  orig: 129, 152
+  offset: 19, 0
+  index: -1
+images/pjp_122
+  rotate: false
+  xy: 2, 20
+  size: 152, 153
+  orig: 172, 162
+  offset: 12, 4
+  index: -1
+images/shadow
+  rotate: false
+  xy: 419, 7
+  size: 25, 26
+  orig: 30, 30
+  offset: 3, 2
+  index: -1
+images/w1
+  rotate: false
+  xy: 346, 78
+  size: 105, 95
+  orig: 156, 152
+  offset: 11, 31
+  index: -1
+images/圖層 1
+  rotate: true
+  xy: 156, 5
+  size: 28, 100
+  orig: 28, 100
+  offset: 0, 0
+  index: -1
+images/圖層 1 - 副本
+  rotate: true
+  xy: 258, 6
+  size: 28, 100
+  orig: 28, 100
+  offset: 0, 0
+  index: -1
+images/圖層 10
+  rotate: true
+  xy: 346, 52
+  size: 24, 46
+  orig: 24, 46
+  offset: 0, 0
+  index: -1
+images/圖層 3
+  rotate: true
+  xy: 388, 2
+  size: 31, 29
+  orig: 31, 29
+  offset: 0, 0
+  index: -1
+images/圖層 4
+  rotate: false
+  xy: 394, 35
+  size: 52, 41
+  orig: 52, 41
+  offset: 0, 0
+  index: -1
+images/圖層 9
+  rotate: false
+  xy: 360, 10
+  size: 26, 40
+  orig: 26, 42
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,58 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "red_point",
+  "_duration": 2,
+  "sample": 10,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "Sprite": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 1,
+              "value": 0
+            },
+            {
+              "frame": 2,
+              "value": 0
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "y": 1,
+                "z": 1,
+                "x": 1,
+                "__type__": "cc.Vec3"
+              }
+            },
+            {
+              "frame": 1,
+              "value": {
+                "y": 1.6,
+                "z": 1,
+                "x": 1.6,
+                "__type__": "cc.Vec3"
+              }
+            },
+            {
+              "frame": 2,
+              "value": {
+                "y": 1.6,
+                "z": 1,
+                "x": 1.6,
+                "__type__": "cc.Vec3"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

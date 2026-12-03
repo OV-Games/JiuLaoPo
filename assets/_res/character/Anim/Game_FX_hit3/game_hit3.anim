@@ -1,0 +1,60 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_hit3",
+  "_duration": 0.125,
+  "sample": 40,
+  "curveData": {
+    "paths": {
+      "Sprite": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "289c414c-5392-42a9-a0d7-c068ec4d928e"
+                }
+              },
+              {
+                "frame": 0.025,
+                "value": {
+                  "__uuid__": "2f477919-88b2-4456-b127-c81ddd6d5036"
+                }
+              },
+              {
+                "frame": 0.05,
+                "value": {
+                  "__uuid__": "75d842f9-6b79-4c82-9c65-070a872a26ca"
+                }
+              },
+              {
+                "frame": 0.075,
+                "value": {
+                  "__uuid__": "ff0c422a-b9ec-4413-a5db-b347c7c1d380"
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__uuid__": "a54421fa-a592-4791-8f11-50be6b1e5851"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

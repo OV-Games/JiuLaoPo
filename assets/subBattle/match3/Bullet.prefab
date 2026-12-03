@@ -1,0 +1,115 @@
+[
+  {
+    "__type__": "cc.Prefab",
+    "_name": "Bullet",
+    "data": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "Bullet",
+    "_components": [
+      {
+        "__id__": 2
+      },
+      {
+        "__id__": 3
+      },
+      {
+        "__id__": 4
+      },
+      {
+        "__id__": 5
+      }
+    ],
+    "_prefab": {
+      "__id__": 6
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 62,
+      "height": 30
+    },
+    "_id": "706aad8d-d53f-4a87-b617-436d7060ddfb"
+  },
+  {
+    "__type__": "cc.RigidBody",
+    "_gravityScale": 2,
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.Sprite",
+    "_sizeMode": 0,
+    "_isTrimmedMode": false,
+    "_materials": [
+      {
+        "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+      }
+    ],
+    "_spriteFrame": {
+      "__uuid__": "ed32417f-1605-4d2b-8afe-3c7b512b5910"
+    },
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.PhysicsPolygonCollider",
+    "_friction": 0.4,
+    "points": [
+      {
+        "y": 0,
+        "x": 30,
+        "__type__": "cc.Vec2"
+      },
+      {
+        "y": 12,
+        "x": 5,
+        "__type__": "cc.Vec2"
+      },
+      {
+        "y": 10,
+        "x": -15,
+        "__type__": "cc.Vec2"
+      },
+      {
+        "y": 0,
+        "x": -30,
+        "__type__": "cc.Vec2"
+      },
+      {
+        "y": -10,
+        "x": -15,
+        "__type__": "cc.Vec2"
+      },
+      {
+        "y": -12,
+        "x": 5,
+        "__type__": "cc.Vec2"
+      }
+    ],
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "178b74bp01FGaDXSrC6g6Ba",
+    "minY": 350,
+    "addMagazine": 5,
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "asset": {
+      "__id__": 0
+    },
+    "root": {
+      "__id__": 1
+    }
+  }
+]

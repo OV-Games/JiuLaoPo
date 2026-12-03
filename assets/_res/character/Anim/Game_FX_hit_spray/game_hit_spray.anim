@@ -1,0 +1,22 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_hit_spray",
+  "sample": 40,
+  "curveData": {
+    "paths": {
+      "Sprite": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -21.3,
+                -3.2
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

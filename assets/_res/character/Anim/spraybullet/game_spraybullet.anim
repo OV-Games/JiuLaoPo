@@ -1,0 +1,55 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_spraybullet",
+  "_duration": 0.3,
+  "sample": 20,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "Sprite": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "9bc23bcd-95ae-451c-b561-d5057a95a2c5"
+                }
+              },
+              {
+                "frame": 0.05,
+                "value": {
+                  "__uuid__": "c7b93b7d-e8e4-4aad-b0db-995ab5504163"
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__uuid__": "b2375892-4cb1-4951-95da-28a5e5af0c3c"
+                }
+              },
+              {
+                "frame": 0.15,
+                "value": {
+                  "__uuid__": "7e61bc79-b3c9-459e-b801-37ffc4c1e4b0"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "e48f6a7c-7573-4f66-87ff-de3e68e6b4b6"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "c3cfea4f-6306-42a1-9658-14675b6f032b"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

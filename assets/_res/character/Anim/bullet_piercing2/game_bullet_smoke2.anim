@@ -1,0 +1,56 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_bullet_smoke2",
+  "_duration": 0.5,
+  "sample": 40,
+  "curveData": {
+    "paths": {
+      "bullet_smoke": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.125,
+              "value": 150,
+              "curve": "linear"
+            },
+            {
+              "frame": 0.5,
+              "value": 0
+            }
+          ],
+          "scaleY": [
+            {
+              "frame": 0,
+              "value": 0.2
+            },
+            {
+              "frame": 0.5,
+              "value": 0.6
+            }
+          ]
+        }
+      },
+      "sprite": {
+        "props": {
+          "color": [
+            {
+              "frame": 0,
+              "value": {
+                "b": 255,
+                "a": 255,
+                "r": 255,
+                "g": 255,
+                "__type__": "cc.Color"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

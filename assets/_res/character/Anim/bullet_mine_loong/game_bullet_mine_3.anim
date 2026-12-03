@@ -1,0 +1,127 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_bullet_mine_3",
+  "_duration": 0.4,
+  "sample": 30,
+  "events": [
+    {
+      "frame": 0.23333333333333334,
+      "func": "onAttack",
+      "params": []
+    }
+  ],
+  "curveData": {
+    "paths": {
+      "sprite": {
+        "props": {
+          "angle": [],
+          "y": [
+            {
+              "frame": 0,
+              "value": 0
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 0.4,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "sprite/New Node/sprite": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "69310b10-f247-4097-995f-69af1050667d"
+                }
+              },
+              {
+                "frame": 0.13333333333333333,
+                "value": {
+                  "__uuid__": "18937e98-bd26-4081-a9b2-4addb3234d3e"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "sprite/New Node/sprite/lm_1_light": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 0.13333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 0.3,
+              "value": 0
+            }
+          ],
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                0,
+                8.558,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "y": 1,
+                "z": 1,
+                "x": 1,
+                "__type__": "cc.Vec3"
+              }
+            },
+            {
+              "frame": 0.13333333333333333,
+              "value": {
+                "y": 4.793,
+                "z": 1,
+                "x": 1,
+                "__type__": "cc.Vec3"
+              }
+            }
+          ]
+        }
+      },
+      "sprite/default_radio_button_off": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 76
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "y": 2.163,
+                "z": 2.163,
+                "x": 4.846,
+                "__type__": "cc.Vec3"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,132 @@
+
+hero_7.png
+size: 772,109
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+M4A1
+  rotate: true
+  xy: 100, 2
+  size: 105, 95
+  orig: 156, 152
+  offset: 12, 28
+  index: -1
+arm12
+  rotate: true
+  xy: 546, 3
+  size: 25, 19
+  orig: 27, 22
+  offset: 1, 0
+  index: -1
+arm2
+  rotate: false
+  xy: 625, 9
+  size: 17, 20
+  orig: 23, 23
+  offset: 5, 0
+  index: -1
+body2
+  rotate: false
+  xy: 726, 6
+  size: 44, 49
+  orig: 44, 49
+  offset: 0, 0
+  index: -1
+d4
+  rotate: false
+  xy: 726, 57
+  size: 39, 50
+  orig: 57, 66
+  offset: 7, 7
+  index: -1
+hand1
+  rotate: true
+  xy: 644, 12
+  size: 17, 15
+  orig: 26, 25
+  offset: 2, 6
+  index: -1
+hand3
+  rotate: true
+  xy: 567, 4
+  size: 24, 20
+  orig: 26, 25
+  offset: 1, 4
+  index: -1
+head2
+  rotate: false
+  xy: 391, 5
+  size: 90, 102
+  orig: 92, 102
+  offset: 1, 0
+  index: -1
+leg2_a
+  rotate: true
+  xy: 589, 6
+  size: 22, 34
+  orig: 23, 35
+  offset: 1, 0
+  index: -1
+leg2_a - 副本 (4)
+  rotate: true
+  xy: 589, 6
+  size: 22, 34
+  orig: 23, 35
+  offset: 1, 0
+  index: -1
+leg2_b
+  rotate: true
+  xy: 510, 3
+  size: 25, 34
+  orig: 27, 38
+  offset: 1, 2
+  index: -1
+null
+  rotate: false
+  xy: 391, 2
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 483, 2
+  size: 25, 26
+  orig: 30, 30
+  offset: 3, 2
+  index: -1
+w1
+  rotate: true
+  xy: 197, 2
+  size: 105, 95
+  orig: 156, 152
+  offset: 12, 28
+  index: -1
+w2
+  rotate: true
+  xy: 294, 2
+  size: 105, 95
+  orig: 156, 152
+  offset: 12, 28
+  index: -1
+w3
+  rotate: true
+  xy: 2, 2
+  size: 105, 96
+  orig: 156, 152
+  offset: 12, 28
+  index: -1
+圖層 1 的複製 2 - 副本 (2)1 - 副本
+  rotate: false
+  xy: 600, 31
+  size: 124, 76
+  orig: 130, 120
+  offset: 4, 23
+  index: -1
+圖層 1 的複製 2 - 副本 (2)1 - 副本 - 副本
+  rotate: false
+  xy: 483, 30
+  size: 115, 77
+  orig: 130, 120
+  offset: 6, 21
+  index: -1

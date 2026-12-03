@@ -1,0 +1,32 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "tunnel_room_m2",
+  "_duration": 4.444444444444445,
+  "sample": 18,
+  "wrapMode": 2,
+  "curveData": {
+    "props": {
+      "x": [
+        {
+          "frame": 0,
+          "value": 0,
+          "curve": "cubicOut"
+        },
+        {
+          "frame": 1.1111111111111112,
+          "value": -180,
+          "curve": "cubicInOut"
+        },
+        {
+          "frame": 3.3333333333333335,
+          "value": 180,
+          "curve": "cubicIn"
+        },
+        {
+          "frame": 4.444444444444445,
+          "value": 0
+        }
+      ]
+    }
+  }
+}

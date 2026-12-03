@@ -1,0 +1,119 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "game_gunfire4",
+  "_duration": 0.7,
+  "sample": 20,
+  "curveData": {
+    "paths": {
+      "Sprite2": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 120
+            },
+            {
+              "frame": 0.15,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Sprite": {
+        "props": {
+          "position": []
+        },
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "82b1fc81-8cb5-4dbc-bd83-8df277cb7dea"
+                }
+              },
+              {
+                "frame": 0.05,
+                "value": {
+                  "__uuid__": "5a04c4ff-6151-4d35-8e09-9b3371f556ea"
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__uuid__": "01373a75-1019-405c-b889-167f813e72c5"
+                }
+              },
+              {
+                "frame": 0.15,
+                "value": {
+                  "__uuid__": "9409ee6d-afee-43c3-8345-45d419d455df"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "bc33b1e8-b663-404c-83c7-859d662da514"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "f241312f-6970-4c82-90e1-f79c364fbfd6"
+                }
+              },
+              {
+                "frame": 0.3,
+                "value": {
+                  "__uuid__": "3beba511-c3ad-427d-b24d-7d7aa990826a"
+                }
+              },
+              {
+                "frame": 0.35,
+                "value": {
+                  "__uuid__": "23f7545a-a6d5-4273-b985-4e5f4f64f052"
+                }
+              },
+              {
+                "frame": 0.4,
+                "value": {
+                  "__uuid__": "3552bef6-f7c6-4654-b0c7-8ec9b2e7f886"
+                }
+              },
+              {
+                "frame": 0.45,
+                "value": {
+                  "__uuid__": "2750c539-7a2c-4a2e-813f-8682870af999"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "8682516a-8ed4-4e49-a14f-42f6adc20d06"
+                }
+              },
+              {
+                "frame": 0.55,
+                "value": {
+                  "__uuid__": "b80908ce-8369-43b8-ab30-394402a5233d"
+                }
+              },
+              {
+                "frame": 0.6,
+                "value": {
+                  "__uuid__": "f016fc47-bce7-427f-8e84-a8a0267e3ab9"
+                }
+              },
+              {
+                "frame": 0.65,
+                "value": {
+                  "__uuid__": "ab39058f-e6b5-4db7-b861-9c33d4f31771"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

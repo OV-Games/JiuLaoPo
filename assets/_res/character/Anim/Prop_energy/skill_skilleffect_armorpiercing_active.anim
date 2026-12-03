@@ -1,0 +1,123 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "skill_skilleffect_armorpiercing_active",
+  "_duration": 0.7,
+  "sample": 20,
+  "wrapMode": "2",
+  "curveData": {
+    "paths": {
+      "Sprite": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "3b963350-402c-48ee-b12f-b9f11f3574dc"
+                }
+              },
+              {
+                "frame": 0.05,
+                "value": {
+                  "__uuid__": "7bf7680a-1a42-4acf-9a8c-a45317e3c229"
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__uuid__": "c84605d9-62fb-4bac-ab1a-dc66b9733752"
+                }
+              },
+              {
+                "frame": 0.15,
+                "value": {
+                  "__uuid__": "38ba2f2c-cfe7-4bb3-9000-5ef267217ce6"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "ce3aa0a9-eea5-4f92-8952-c2f3c9d299ca"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "c687d910-532f-4e36-a170-b2cb97eea5b1"
+                }
+              },
+              {
+                "frame": 0.3,
+                "value": {
+                  "__uuid__": "b172cb8c-6e2d-4ed8-9f0a-807d9b0927f1"
+                }
+              },
+              {
+                "frame": 0.35,
+                "value": {
+                  "__uuid__": "646c9f82-0e61-4f01-9202-2ec57689450a"
+                }
+              },
+              {
+                "frame": 0.4,
+                "value": {
+                  "__uuid__": "2f5c6f92-8f4d-4066-962c-7cc79f201447"
+                }
+              },
+              {
+                "frame": 0.45,
+                "value": {
+                  "__uuid__": "d527ce0d-3ac5-48ac-b6aa-cde18c5f2e2e"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "8dba08c0-3f8f-44d2-9400-9cca466e3c21"
+                }
+              },
+              {
+                "frame": 0.55,
+                "value": {
+                  "__uuid__": "03bf5515-3d12-4f4f-b07a-3bec1cfbc154"
+                }
+              },
+              {
+                "frame": 0.6,
+                "value": {
+                  "__uuid__": "52f8d064-176b-41c3-b542-5f269c7f1796"
+                }
+              },
+              {
+                "frame": 0.65,
+                "value": {
+                  "__uuid__": "15c109fb-9eaf-4186-a80b-0fcecdf420f1"
+                }
+              }
+            ]
+          }
+        },
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            }
+          ],
+          "color": [
+            {
+              "frame": 0,
+              "value": {
+                "b": 141,
+                "a": 255,
+                "r": 255,
+                "g": 232,
+                "__type__": "cc.Color"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

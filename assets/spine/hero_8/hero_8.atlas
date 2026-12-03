@@ -1,0 +1,125 @@
+
+hero_8.png
+size: 1056,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arm1 - 副本 (2)
+  rotate: false
+  xy: 978, 21
+  size: 25, 21
+  orig: 27, 22
+  offset: 1, 0
+  index: -1
+arm2 - 副本
+  rotate: true
+  xy: 978, 2
+  size: 17, 20
+  orig: 23, 23
+  offset: 4, 0
+  index: -1
+body - 副本 (2)
+  rotate: true
+  xy: 978, 71
+  size: 44, 49
+  orig: 44, 49
+  offset: 0, 0
+  index: -1
+box_1
+  rotate: true
+  xy: 2, 3
+  size: 264, 242
+  orig: 372, 357
+  offset: 63, 67
+  index: -1
+box_2
+  rotate: true
+  xy: 246, 3
+  size: 264, 242
+  orig: 372, 357
+  offset: 63, 67
+  index: -1
+box_3
+  rotate: true
+  xy: 490, 3
+  size: 264, 242
+  orig: 372, 357
+  offset: 63, 67
+  index: -1
+box_4
+  rotate: true
+  xy: 734, 3
+  size: 264, 242
+  orig: 372, 357
+  offset: 63, 67
+  index: -1
+hairb_e - 副本2 - 副本 - 副本 (2)
+  rotate: false
+  xy: 1006, 38
+  size: 20, 31
+  orig: 26, 38
+  offset: 3, 3
+  index: -1
+hand1 - 副本 (2)
+  rotate: false
+  xy: 1028, 27
+  size: 20, 18
+  orig: 26, 25
+  offset: 1, 4
+  index: -1
+hand1 - 副本 (2) - 副本
+  rotate: false
+  xy: 1005, 18
+  size: 20, 18
+  orig: 26, 25
+  offset: 1, 4
+  index: -1
+head2 - 副本
+  rotate: false
+  xy: 978, 171
+  size: 67, 96
+  orig: 67, 96
+  offset: 0, 0
+  index: -1
+leg2_a
+  rotate: false
+  xy: 1029, 47
+  size: 22, 33
+  orig: 23, 35
+  offset: 1, 0
+  index: -1
+leg2_a - 副本
+  rotate: false
+  xy: 1029, 47
+  size: 22, 33
+  orig: 23, 35
+  offset: 1, 0
+  index: -1
+leg2_b
+  rotate: false
+  xy: 1029, 82
+  size: 25, 33
+  orig: 27, 38
+  offset: 2, 2
+  index: -1
+lm_0throw
+  rotate: false
+  xy: 978, 117
+  size: 75, 52
+  orig: 80, 53
+  offset: 2, 0
+  index: -1
+null
+  rotate: false
+  xy: 1047, 266
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 978, 44
+  size: 26, 25
+  orig: 30, 30
+  offset: 2, 2
+  index: -1

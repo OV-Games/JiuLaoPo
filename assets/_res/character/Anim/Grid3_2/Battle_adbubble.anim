@@ -1,0 +1,40 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "Battle_adbubble",
+  "_duration": 1.4666666666666666,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {},
+    "props": {
+      "scale": [
+        {
+          "frame": 0,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 1,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 0.5666666666666667,
+          "value": {
+            "y": 1.02,
+            "z": 1,
+            "x": 1.02,
+            "__type__": "cc.Vec3"
+          }
+        },
+        {
+          "frame": 1.4666666666666666,
+          "value": {
+            "y": 1,
+            "z": 1,
+            "x": 1,
+            "__type__": "cc.Vec3"
+          }
+        }
+      ]
+    }
+  }
+}
