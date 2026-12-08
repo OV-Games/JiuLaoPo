@@ -212,10 +212,9 @@ async function run() {
       await snapshot(mode + '-menu');
       await evaluate(seedRandom);
       await gesture([360,724]);
-      const opening = await waitFor(state, value => value.spawned === 200);
+      const opening = await waitFor(state, value => value.spawned === 200 && value.music === 1);
       assert.equal(opening.page, 'playing');
       assert.equal(opening.help, 'push');
-      assert.equal(opening.music, 1);
       assert.deepEqual(opening.grid, seeded());
       await snapshot(mode + '-opening');
       const board = opening.grid.map(row=>[...row].map(Number));
