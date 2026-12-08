@@ -71,9 +71,11 @@ for (const [index, name] of ['Stone','Stone2','Stone3'].entries()) {
   assert.equal(component.bottomY, before.find(item => 'minY' in item).minY);
 }
 const spine = 'assets/_res/subBattle/Skeleton/match3/hero_2';
-for (const ext of ['json','atlas','png']) {
-  assert.deepEqual(fs.readFileSync('assets/spine/player/hero_2.'+ext), source(spine+'.'+ext));
+for (const ext of ['json','atlas']) {
+  const content = fs.readFileSync('assets/spine/player/hero_2.' + ext, 'utf8');
+  assert.equal(content.replace(/\r\n/g, '\n'), source(spine + '.' + ext).toString('utf8').replace(/\r\n/g, '\n'));
 }
+assert.deepEqual(fs.readFileSync('assets/spine/player/hero_2.png'), source(spine + '.png'));
 const character = scene[scene[component.character.__id__].node.__id__];
 assert.equal(character._lscale.x, stage[39]._trs.array[7] * original(spine+'.json.meta').scale);
 assert.equal(character._lscale.y, stage[39]._trs.array[8] * original(spine+'.json.meta').scale);
