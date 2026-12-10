@@ -56,7 +56,7 @@
 
 ## Web 测试部署
 
-测试链接：https://ov-games.github.io/JiuXiaoYiZi/ （GitHub Pages，源分支 `gh-pages`，根目录即 Web Mobile 构建产物；仓库已公开以满足 Pages 计划要求）。注意 GitHub Pages 在中国大陆手机网络经常打不开，国内测试优先用以下替代（根目录同样放构建产物）：Cloudflare Pages 免费上传 zip（`*.pages.dev` 永久链接，无需备案，国内速度看线路）；或香港区域 OSS/COS + 自有域名（无需 ICP 备案，国内访问快且稳，域名约 ¥50/年）；EdgeOne Pages 默认域名在大陆区只有 3 小时预览令牌，绑自定义域名选「全球可用区（不含中国大陆）」才免备案；对象存储默认域名不能预览网页，必须绑自定义域名。最终形态是导出微信/抖音小游戏版，用开发者工具预览二维码在 App 内真机测试。本地同网络也可直接打开构建目录验证，局域网临时服务用 `python3 -m http.server 8080 --bind 0.0.0.0 --directory build/web-mobile`（测完关掉）。
+测试链接（国内优先）：https://jiuxiaoyizi.pages.dev/ （Cloudflare Pages，项目 `jiuxiaoyizi`，用 Wrangler 直传 `build/web-mobile` 部署，部署后已注销本机令牌）。备用链接：https://ov-games.github.io/JiuXiaoYiZi/ （GitHub Pages，源分支 `gh-pages`，根目录即 Web Mobile 构建产物；仓库已公开以满足 Pages 计划要求）。注意 GitHub Pages 在中国大陆手机网络经常打不开，国内测试优先用以下替代（根目录同样放构建产物）：Cloudflare Pages 免费上传 zip（`*.pages.dev` 永久链接，无需备案，国内速度看线路）；或香港区域 OSS/COS + 自有域名（无需 ICP 备案，国内访问快且稳，域名约 ¥50/年）；EdgeOne Pages 默认域名在大陆区只有 3 小时预览令牌，绑自定义域名选「全球可用区（不含中国大陆）」才免备案；对象存储默认域名不能预览网页，必须绑自定义域名。最终形态是导出微信/抖音小游戏版，用开发者工具预览二维码在 App 内真机测试。本地同网络也可直接打开构建目录验证，局域网临时服务用 `python3 -m http.server 8080 --bind 0.0.0.0 --directory build/web-mobile`（测完关掉）。
 
 重新发布：先用 Creator 3.8.8 构建 Web Mobile，再在独立 worktree 里把 `build/web-mobile` 内容推到 `gh-pages` 分支（不要在主工作区分支出该分支，避免删动工程文件）：
 
