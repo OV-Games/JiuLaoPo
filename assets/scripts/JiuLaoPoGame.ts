@@ -342,7 +342,8 @@ export class JiuLaoPoGame extends Component {
     const ads = this.levelIndex >= 1;
     if (this.reviveButton) this.reviveButton.active = this.page === 'lost' && ads && !this.revived;
     if (this.doubleButton) {
-      this.doubleButton.active = this.page === 'won' && ads && !this.doubled;
+      // Coin doubling hidden for now (wallet not exposed in this build).
+      this.doubleButton.active = false;
       this.doubleButton.getChildByName('Label')!.getComponent(Label)!.string =
         `【广告】看广告翻倍 +${this.reward}金币`;
     }
@@ -573,7 +574,7 @@ export class JiuLaoPoGame extends Component {
     const layout = boardLayout(level, this.baseRect);
     this.layoutMarkers(level, layout.originX, layout.originY, layout.cellSize);
     this.show('menu', '救小姨子',
-      `第${this.levelIndex + 1}关 · ${level.name} · ${this.coins}金币\n${level.timeLimit} 秒内让 ${level.goal} 块石头落下`,
+      `第${this.levelIndex + 1}关 · ${level.name}\n${level.timeLimit} 秒内让 ${level.goal} 块石头落下`,
       `开始第${this.levelIndex + 1}关`, this.unlockedLevel > 0 ? '从第1关开始' : '');
   }
 
@@ -601,13 +602,11 @@ export class JiuLaoPoGame extends Component {
       this.unlockedLevel = Math.max(this.unlockedLevel,
         Math.min(this.levelIndex + 1, LEVELS.length - 1));
       this.saveProgress();
-      this.coins += this.reward;
-      this.saveCoins();
     }
     const hasNext = this.levelIndex < LEVELS.length - 1;
     const count = '石头数量 ' + this.dropped + ' / ' + this.goal;
     this.show(won ? 'won' : 'lost', won ? '救援成功' : '时间到',
-      won ? `第${this.levelIndex + 1}关完成！${count}\n奖励 ${this.reward} 金币 · 余额 ${this.coins}`
+      won ? `第${this.levelIndex + 1}关完成！${count}\n奖励 ${this.reward} 金币`
         : count + '\n再试一次，优先打开落石通道',
       won ? (hasNext ? '下一关' : '再玩一次') : '再玩一次', '返回');
   }
@@ -621,7 +620,8 @@ export class JiuLaoPoGame extends Component {
     this.secondary.node.active = !!secondary;
     this.pauseButton.interactable = false;
     this.overlay.active = true;
-    if (this.levelSelect) this.levelSelect.active = page === 'menu';
+    // Direct level select hidden for now; progression via unlocks only.
+    if (this.levelSelect) this.levelSelect.active = false;
     this.refreshAdButtons();
   }
 

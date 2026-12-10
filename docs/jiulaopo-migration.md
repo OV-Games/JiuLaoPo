@@ -17,7 +17,7 @@
 
 ## 关卡进度（初步设计）
 
-`assets/scripts/LevelConfig.ts` 定义了六关递进，第 6 关保持原版数值（场景里保存的属性即终局关参数，`verify-stage.cjs` 仍以原版为准）。棋盘固定使用原版 640×704 的矩形区域，格子取 `min(宽/列数, 高/行数)` 并居中，所以前期关卡格子大、数量少，逐步变小、变密。通关进入下一关，解锁进度保存在本地存储；菜单可继续最高解锁关或从第 1 关重开。测试阶段菜单面板下方还列出全部六关按钮（运行时克隆次级按钮生成，不改场景），点任意一关直接进入试玩，不受解锁进度限制。
+`assets/scripts/LevelConfig.ts` 定义了六关递进，第 6 关保持原版数值（场景里保存的属性即终局关参数，`verify-stage.cjs` 仍以原版为准）。棋盘固定使用原版 640×704 的矩形区域，格子取 `min(宽/列数, 高/行数)` 并居中，所以前期关卡格子大、数量少，逐步变小、变密。通关进入下一关，解锁进度保存在本地存储；菜单可继续最高解锁关或从第 1 关重开。首页六关直选按钮与金币余额/翻倍功能目前隐藏（代码保留，`buildLevelSelect` 不再激活、金币不再发放也不显示余额），恢复时改回激活条件即可。
 
 | 关 | 名称 | 棋盘 | 颜色 | 格子 | 目标（60 秒） | 奖励 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -39,7 +39,7 @@
 | 点位 | 出现条件 | 奖励 | 上限 |
 | --- | --- | --- | --- |
 | 复活 | 第 2 关起，超时失败结算页 | +30 秒继续（同一局盘面、石头和推杆位置不变） | 每局 1 次 |
-| 金币翻倍 | 第 2 关起，通关结算页 | 额外 +本关奖励金币（余额持久化，菜单和结算页可见） | 每局 1 次 |
+| 金币翻倍 | 第 2 关起，通关结算页（测试版隐藏，代码保留） | 额外 +本关奖励金币 | 每局 1 次 |
 | +30 秒 | 第 2 关起，暂停面板 | +30 秒并继续 | 每局 1 次 |
 | 一步提示 | 第 2 关起，局内 HUD 按钮（测试版整局显示） | 高亮一步可消除的交换（最大消除），3 秒或拖动后消失 | 每局 1 次 |
 
@@ -56,7 +56,7 @@
 
 ## Web 测试部署
 
-测试链接（国内优先）：https://jiuxiaoyizi.pages.dev/ （Cloudflare Pages，项目 `jiuxiaoyizi`，用 Wrangler 直传 `build/web-mobile` 部署，部署后已注销本机令牌）。备用链接：https://ov-games.github.io/JiuXiaoYiZi/ （GitHub Pages，源分支 `gh-pages`，根目录即 Web Mobile 构建产物；仓库已公开以满足 Pages 计划要求）。注意 GitHub Pages 在中国大陆手机网络经常打不开，国内测试优先用以下替代（根目录同样放构建产物）：Cloudflare Pages 免费上传 zip（`*.pages.dev` 永久链接，无需备案，国内速度看线路）；或香港区域 OSS/COS + 自有域名（无需 ICP 备案，国内访问快且稳，域名约 ¥50/年）；EdgeOne Pages 默认域名在大陆区只有 3 小时预览令牌，绑自定义域名选「全球可用区（不含中国大陆）」才免备案；对象存储默认域名不能预览网页，必须绑自定义域名。最终形态是导出微信/抖音小游戏版，用开发者工具预览二维码在 App 内真机测试。本地同网络也可直接打开构建目录验证，局域网临时服务用 `python3 -m http.server 8080 --bind 0.0.0.0 --directory build/web-mobile`（测完关掉）。
+测试链接（国内优先）：https://jiuxiaoyizi.pages.dev/ （Cloudflare Pages，项目 `jiuxiaoyizi`，用本机 Wrangler 登录态直传 `build/web-mobile` 部署；更新时 `npx wrangler pages deploy build/web-mobile --project-name jiuxiaoyizi --branch main`）。备用链接：https://ov-games.github.io/JiuXiaoYiZi/ （GitHub Pages，源分支 `gh-pages`，根目录即 Web Mobile 构建产物；仓库已公开以满足 Pages 计划要求）。注意 GitHub Pages 在中国大陆手机网络经常打不开，国内测试优先用以下替代（根目录同样放构建产物）：Cloudflare Pages 免费上传 zip（`*.pages.dev` 永久链接，无需备案，国内速度看线路）；或香港区域 OSS/COS + 自有域名（无需 ICP 备案，国内访问快且稳，域名约 ¥50/年）；EdgeOne Pages 默认域名在大陆区只有 3 小时预览令牌，绑自定义域名选「全球可用区（不含中国大陆）」才免备案；对象存储默认域名不能预览网页，必须绑自定义域名。最终形态是导出微信/抖音小游戏版，用开发者工具预览二维码在 App 内真机测试。本地同网络也可直接打开构建目录验证，局域网临时服务用 `python3 -m http.server 8080 --bind 0.0.0.0 --directory build/web-mobile`（测完关掉）。
 
 重新发布：先用 Creator 3.8.8 构建 Web Mobile，再在独立 worktree 里把 `build/web-mobile` 内容推到 `gh-pages` 分支（不要在主工作区分支出该分支，避免删动工程文件）：
 
