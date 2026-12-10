@@ -54,6 +54,20 @@
 - 保留原盘面生成器的候选方向和配色约束。部分随机组合会留下缺色位置，独立版显示空螺丝帽并保留支撑，缺色位置不参与拖动。
 - 物理分布受帧调度、石头实际生成间隔和 Box2D 版本影响。固定种子用于复现棋盘和输入顺序，动态落石按阶段行为和结算阈值验收。
 
+## Web 测试部署
+
+测试链接：https://ov-games.github.io/JiuLaoPo/ （GitHub Pages，源分支 `gh-pages`，根目录即 Web Mobile 构建产物；仓库已公开以满足 Pages 计划要求）。本地同网络也可直接打开构建目录验证，局域网临时服务用 `python3 -m http.server 8080 --bind 0.0.0.0 --directory build/web-mobile`（测完关掉）。
+
+重新发布：先用 Creator 3.8.8 构建 Web Mobile，再在独立 worktree 里把 `build/web-mobile` 内容推到 `gh-pages` 分支（不要在主工作区分支出该分支，避免删动工程文件）：
+
+```bash
+git worktree add --detach /tmp/jl-pages HEAD
+cd /tmp/jl-pages && git checkout --orphan gh-pages && git rm -rf .
+cp -R <工程>/build/web-mobile/. . && touch .nojekyll
+git add -fA && git commit -m "Deploy web build for testing" && git push origin gh-pages
+cd <工程> && git worktree remove --force /tmp/jl-pages
+```
+
 ## 可复跑命令
 
 在仓库根目录执行。需要 Node.js 22 或以上、TypeScript 以及 Chrome。默认读取 Windows 上的全局 TypeScript，并从 Chrome 默认安装位置启动，也可以设置 `TYPESCRIPT_PATH` 和 `CHROME_BIN`。用于核对旧文件的本地 `v2.4-original` 分支可以通过 `git branch v2.4-original origin/v2.4-original` 创建。
