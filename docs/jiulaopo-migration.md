@@ -1,4 +1,4 @@
-# 救老婆迁移记录
+# 救小姨子迁移记录
 
 ## 原版入口和玩法
 
@@ -56,7 +56,7 @@
 
 ## Web 测试部署
 
-测试链接：https://ov-games.github.io/JiuLaoPo/ （GitHub Pages，源分支 `gh-pages`，根目录即 Web Mobile 构建产物；仓库已公开以满足 Pages 计划要求）。本地同网络也可直接打开构建目录验证，局域网临时服务用 `python3 -m http.server 8080 --bind 0.0.0.0 --directory build/web-mobile`（测完关掉）。
+测试链接：https://ov-games.github.io/JiuXiaoYiZi/ （GitHub Pages，源分支 `gh-pages`，根目录即 Web Mobile 构建产物；仓库已公开以满足 Pages 计划要求）。本地同网络也可直接打开构建目录验证，局域网临时服务用 `python3 -m http.server 8080 --bind 0.0.0.0 --directory build/web-mobile`（测完关掉）。
 
 重新发布：先用 Creator 3.8.8 构建 Web Mobile，再在独立 worktree 里把 `build/web-mobile` 内容推到 `gh-pages` 分支（不要在主工作区分支出该分支，避免删动工程文件）：
 

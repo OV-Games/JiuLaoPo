@@ -1,6 +1,6 @@
 import {
   _decorator, AudioClip, AudioSource, BoxCollider2D, Button, Color, Component, EventTouch, instantiate, Label,
-  Node, PhysicsSystem2D, Prefab, Size, Sprite, sp, sys, UITransform, Vec2, Vec3,
+  Node, PhysicsSystem2D, Prefab, setDisplayStats, Size, Sprite, sp, sys, UITransform, Vec2, Vec3,
 } from 'cc';
 import { AdPlacement, MockRewardedAd, adRewardText } from './AdService';
 import { BoardRect, LEVELS, LevelDefinition, boardLayout, levelAt } from './LevelConfig';
@@ -109,6 +109,7 @@ export class JiuLaoPoGame extends Component {
   private static readonly COINS_KEY = 'jiulaopo.coins.v1';
 
   onLoad(): void {
+    setDisplayStats(false);
     this.baseRect = {
       x: this.gridX,
       y: this.gridY,
@@ -571,7 +572,7 @@ export class JiuLaoPoGame extends Component {
     const level = levelAt(this.levelIndex);
     const layout = boardLayout(level, this.baseRect);
     this.layoutMarkers(level, layout.originX, layout.originY, layout.cellSize);
-    this.show('menu', '救老婆',
+    this.show('menu', '救小姨子',
       `第${this.levelIndex + 1}关 · ${level.name} · ${this.coins}金币\n${level.timeLimit} 秒内让 ${level.goal} 块石头落下`,
       `开始第${this.levelIndex + 1}关`, this.unlockedLevel > 0 ? '从第1关开始' : '');
   }
