@@ -4,7 +4,7 @@ const http = require('node:http');
 const os = require('node:os');
 const path = require('node:path');
 const assert = require('node:assert/strict');
-const { apply, neighbors, loadBoard, normalized, rng } = require('./verify-rules.cjs');
+const { apply, neighbors, loadBoard, loadLevels, normalized, rng } = require('./verify-rules.cjs');
 
 const root = path.resolve(process.argv[2] ?? 'build/web-mobile');
 const mode = process.argv[3] ?? 'touch';
@@ -201,6 +201,9 @@ async function run() {
       const probe = "window.cc?.director?.getScene()?.getChildByPath('Canvas/JiuLaoPo')?.getComponent('JiuLaoPoGame')";
       await waitFor(() => evaluate('Boolean(' + probe + '?.music)'), Boolean);
       await evaluate('window.game = ' + probe + '; cc.debug.setDisplayStats(false)');
+      // The seeded win route targets the final level's original 11x10 tuning.
+      const lastLevel = loadLevels().LEVELS.length - 1;
+      await evaluate(`game.levelIndex = ${lastLevel}; game.unlockedLevel = ${lastLevel};`);
       const state = (includeRocks = false) => evaluate('({' +
         'page:game.page, end:game.page==="won"||game.page==="lost", remaining:game.remaining, dropped:game.dropped,' +
         'spawned:game.spawned, grid:game.board?.cells.map(row=>row.join("")), music:game.music.state,' +

@@ -18,6 +18,26 @@ function loadBoard() {
   vm.runInNewContext(outputText, { exports });
   return exports.RescueBoard;
 }
+function loadLevels() {
+  const ts = require(process.env.TYPESCRIPT_PATH ||
+    path.join(process.env.APPDATA, 'npm/node_modules/typescript'));
+  const { outputText } = ts.transpileModule(fs.readFileSync('assets/scripts/LevelConfig.ts', 'utf8'), {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
+  });
+  const exports = {};
+  vm.runInNewContext(outputText, { exports });
+  return exports;
+}
+function loadAdService() {
+  const ts = require(process.env.TYPESCRIPT_PATH ||
+    path.join(process.env.APPDATA, 'npm/node_modules/typescript'));
+  const { outputText } = ts.transpileModule(fs.readFileSync('assets/scripts/AdService.ts', 'utf8'), {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
+  });
+  const exports = {};
+  vm.runInNewContext(outputText, { exports });
+  return exports;
+}
 function loadLegacy(random) {
   const window = {};
   let manager;
@@ -91,5 +111,89 @@ if (require.main === module) {
     }
   }
   console.log('100 seeded 2.4 opening boards and all neighboring exchanges match.');
+
+  const { LEVELS, boardLayout } = loadLevels();
+  assert.deepEqual(normalized(LEVELS.at(-1)),
+    { name: LEVELS.at(-1).name, rows: 11, columns: 10, colors: 3, timeLimit: 60, total: 200, goal: 160, reward: 50 },
+    'final level keeps the original 2.4 tuning');
+  const rect = { x: 56, y: 256, width: 640, height: 704 };
+  let previousCells = 0;
+  let previousCellSize = Infinity;
+  let previousRatio = 0;
+  LEVELS.forEach((level, index) => {
+    const cells = level.rows * level.columns;
+    assert(cells > previousCells, 'level ' + index + ' board grows');
+    previousCells = cells;
+    const { cellSize } = boardLayout(level, rect);
+    assert(cellSize < previousCellSize, 'level ' + index + ' cells shrink');
+    assert(cellSize >= 48, 'level ' + index + ' cells stay tappable');
+    previousCellSize = cellSize;
+    const ratio = level.goal / level.total;
+    assert(ratio > previousRatio && level.goal < level.total, 'level ' + index + ' goal ratio rises');
+    previousRatio = ratio;
+    assert(level.colors === 2 || level.colors === 3, 'level ' + index + ' colour count');
+    for (let seed = 0; seed < 50; seed++) {
+      const board = new RescueBoard(level.rows, level.columns, rng(seed + index * 1000), level.colors);
+      assert.equal(board.cells.length, level.rows, 'level ' + index + ' rows');
+      assert(board.cells.every(row => row.length === level.columns), 'level ' + index + ' columns');
+      const distinct = new Set(board.cells.flat().filter(Boolean));
+      assert(distinct.size <= level.colors, 'level ' + index + ' distinct colours');
+      assert([...distinct].every(value => [1, 2, 4].includes(value)), 'level ' + index + ' screw values');
+      assert(neighbors(board.cells).some(move => apply(board.cells, move)),
+        'level ' + index + ' seed ' + seed + ' has a valid move');
+      if (index < LEVELS.length - 1) {
+        // Fill-generated levels: every cell coloured, no opening triple, and
+        // the stone entry at the top-right can be cleared on move one.
+        // The final level keeps the original generator (rare empty cells).
+        assert(board.cells.flat().every(value => value), 'level ' + index + ' has no empty cell');
+        const entryClear = neighbors(board.cells).some(move => {
+          const next = apply(board.cells, move);
+          if (!next) return false;
+          return [level.columns - 2, level.columns - 1].some(col =>
+            board.cells[level.rows - 1][col] && next[level.rows - 1][col] === 0);
+        });
+        assert(entryClear, 'level ' + index + ' seed ' + seed + ' entry cell clearable');
+        assert(board.plantedSolutionExists(level.columns - 3),
+          'level ' + index + ' seed ' + seed + ' has a clearable entry shaft');
+        for (let row = 0; row < level.rows; row++) {
+          for (let col = 0; col < level.columns; col++) {
+            const value = board.cells[row][col];
+            if (!value) continue;
+            assert(!(col + 2 < level.columns && value === board.cells[row][col + 1]
+              && value === board.cells[row][col + 2]), 'level ' + index + ' no opening triple');
+            assert(!(row + 2 < level.rows && value === board.cells[row + 1][col]
+              && value === board.cells[row + 2][col]), 'level ' + index + ' no opening triple');
+          }
+        }
+      }
+    }
+    console.log('level ' + (index + 1) + ' ' + level.name + ': ' + level.rows + 'x' + level.columns
+      + ', ' + level.colors + ' colours, cell ' + cellSize.toFixed(1) + 'px, goal '
+      + level.goal + '/' + level.total + ' in ' + level.timeLimit + 's');
+  });
+  console.log('All ' + LEVELS.length + ' levels ramp monotonically and generate playable boards.');
+
+  const { MockRewardedAd } = loadAdService();
+  const ad = new MockRewardedAd('revive', 3);
+  assert.equal(ad.tick(1), false, 'reward not ready mid-video');
+  assert.equal(ad.claim(), false, 'no reward before full watch');
+  assert.equal(ad.closeEarly(), false, 'early close grants nothing');
+  assert.equal(ad.tick(2), true, 'ready after full watch');
+  assert.equal(ad.claim(), true, 'reward granted after full watch');
+  const hintAd = new MockRewardedAd('hint', 3);
+  hintAd.tick(1);
+  assert.equal(hintAd.claim(), false, 'hint ad also requires full watch');
+  console.log('Mock rewarded ad requires a full watch before granting rewards.');
+
+  const hintBoard = new RescueBoard(6, 5, rng(3), 2);
+  const hint = hintBoard.hintMove();
+  assert(hint, 'generated board offers a hint move');
+  assert(hintBoard.hasMoves(), 'board reports moves available');
+  assert(hintBoard.exchange(hint).length >= 3, 'hint move actually clears');
+  const dead = new RescueBoard(6, 5, rng(3), 2);
+  for (const row of dead.cells) row.fill(0);
+  assert.equal(dead.hintMove(), null, 'cleared board has no hint');
+  assert.equal(dead.hasMoves(), false, 'cleared board reports no moves');
+  console.log('Hint move clears on a generated board; empty board reports no moves.');
 }
-module.exports = { normalized, apply, neighbors, loadBoard, rng };
+module.exports = { normalized, apply, neighbors, loadBoard, loadLevels, loadAdService, rng };
